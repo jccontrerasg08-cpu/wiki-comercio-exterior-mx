@@ -35,6 +35,10 @@ class FichaTests(unittest.TestCase):
         ficha = wiki_ficha.build_ficha({**META, "reviewed_at": "2026-12-01"}, {}, {}, date(2026, 12, 22))
         self.assertTrue(ficha.startswith('!!! abstract "Ficha"'))
 
+    def test_build_date_honors_source_date_epoch(self) -> None:
+        self.assertEqual(wiki_ficha.build_date({"SOURCE_DATE_EPOCH": "1797897600"}), date(2026, 12, 22))
+        self.assertEqual(wiki_ficha.build_date({"SOURCE_DATE_EPOCH": "x"}), date.today())
+
     def test_backlinks_resolve_relative_links_and_skip_self(self) -> None:
         pages = {
             "wiki/a/uno.md": "Ver [dos](../b/dos.md#x) y [yo](uno.md).",

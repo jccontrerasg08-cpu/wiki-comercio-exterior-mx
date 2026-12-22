@@ -8,7 +8,7 @@ de MDN.
 """
 from __future__ import annotations
 
-from datetime import date
+from datetime import date, datetime, timezone
 import os
 from pathlib import Path
 import re
@@ -106,6 +106,14 @@ def decorate(markdown: str, src: str, description: str | None, ficha: str, linke
     return text + "\n"
 
 
+def build_date(environ: dict[str, str] = os.environ) -> date:
+    """Fecha de compilación; respeta SOURCE_DATE_EPOCH para builds reproducibles."""
+    epoch = environ.get("SOURCE_DATE_EPOCH")
+    if epoch and epoch.isdigit():
+        return datetime.fromtimestamp(int(epoch), tz=timezone.utc).date()
+    return date.today()
+
+
 # --- Ganchos de MkDocs -------------------------------------------------------
 
 def on_config(config, **kwargs):
@@ -137,7 +145,7 @@ def on_page_markdown(markdown, page, config, files, **kwargs):
     meta = _state.get("meta", {}).get(src)
     if not meta or meta.get("content_type") != "wiki_explainer" or src == "wiki/index.md":
         return markdown
-    ficha = build_ficha(meta, _state["instruments"], _state["sources"], date.today())
+    ficha = build_ficha(meta, _state["instruments"], _state["sources"], build_date())
     titles = _state.get("titles", {})
     linked = [(other, titles.get(other, other)) for other in _state.get("backlinks", {}).get(src, [])]
     return decorate(markdown, src, page.meta.get("description"), ficha, linked)
