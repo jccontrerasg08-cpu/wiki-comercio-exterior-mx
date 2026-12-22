@@ -128,7 +128,7 @@ class SniceDiscoveryRetryTests(unittest.TestCase):
 
         self.assertIn("IMMEX_MAYO2026", result)
         self.assertEqual(transport.calls, 2)
-        self.assertEqual(sleeps, [DiscoveryPolicy().backoff_s])
+        self.assertEqual(sleeps, [5.0])
 
     def test_transient_http_status_is_retried(self) -> None:
         sleeps: list[float] = []
@@ -145,15 +145,14 @@ class SniceDiscoveryRetryTests(unittest.TestCase):
         self.assertIn("PROSEC_MAYO2026", result)
         self.assertEqual(sleeps, [5.0, 10.0])
 
-    def test_gives_up_after_bounded_attempts_with_clear_error(self) -> None:
-        policy = DiscoveryPolicy(attempts=2, backoff_s=0)
-        transport = SequenceTransport([OSError("reset"), OSError("reset again")])
+    def test_gives_up_after_three_attempts_with_clear_error(self) -> None:
+        transport = SequenceTransport([OSError("reset")] * 3)
 
         with self.assertRaises(TransientSniceError) as caught:
-            fetch_index_html(transport, INDEX_URL, policy=policy, sleeper=lambda _s: None)
+            fetch_index_html(transport, INDEX_URL, sleeper=lambda _s: None)
 
-        self.assertIn("after 2 attempts", str(caught.exception))
-        self.assertEqual(transport.calls, 2)
+        self.assertIn("after 3 attempts", str(caught.exception))
+        self.assertEqual(transport.calls, 3)
 
     def test_permanent_errors_are_not_retried(self) -> None:
         transport = SequenceTransport(
@@ -165,12 +164,6 @@ class SniceDiscoveryRetryTests(unittest.TestCase):
 
         self.assertNotIsInstance(caught.exception, TransientSniceError)
         self.assertEqual(transport.calls, 1)
-
-    def test_policy_rejects_unbounded_attempts(self) -> None:
-        with self.assertRaises(ValueError):
-            DiscoveryPolicy(attempts=0)
-        with self.assertRaises(ValueError):
-            DiscoveryPolicy(attempts=6)
 
 
 class SnicePayloadTests(unittest.TestCase):

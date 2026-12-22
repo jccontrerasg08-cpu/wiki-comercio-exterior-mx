@@ -36,6 +36,8 @@ OUTPUT_NAMES = {
 _DATE_PAIR = re.compile(r"_\d{8}-\d{8}", re.IGNORECASE)
 _STATE_METADATA_FIELDS = ("bytes", "last_modified", "source_url")
 _TRANSIENT_HTTP_STATUSES = frozenset({408, 425, 429, 500, 502, 503, 504})
+_ATTEMPTS = 3
+_BACKOFF_S = 5.0
 
 
 class TransientSniceError(ValueError):
@@ -48,16 +50,10 @@ class DiscoveryPolicy:
     max_bytes: int = 16 * 1024 * 1024
     chunk_size: int = 65_536
     allowed_hosts: tuple[str, ...] = ("www.snice.gob.mx", "snice.gob.mx")
-    attempts: int = 3
-    backoff_s: float = 5.0
 
     def __post_init__(self) -> None:
         if self.timeout_s <= 0:
             raise ValueError("timeout_s must be positive")
-        if not 1 <= self.attempts <= 5:
-            raise ValueError("attempts must be between 1 and 5")
-        if self.backoff_s < 0:
-            raise ValueError("backoff_s must not be negative")
         if self.max_bytes <= 0:
             raise ValueError("max_bytes must be positive")
         if self.chunk_size <= 0:
@@ -92,23 +88,23 @@ def fetch_index_html(
     """Fetch the Apache-style collection index with strict host and size bounds.
 
     Network errors (including read timeouts) and HTTP 408/425/429/5xx are retried
-    with exponential backoff up to ``policy.attempts`` times. Any other problem
+    up to 3 times (waits of 5 s and 10 s). Any other problem
     (wrong host, redirect, media type, size, missing markers) fails immediately.
     """
 
     selected = policy or DiscoveryPolicy()
     _validate_collection_url(url, selected)
     last_error: Exception | None = None
-    for attempt in range(selected.attempts):
+    for attempt in range(_ATTEMPTS):
         try:
             return _fetch_index_once(transport, url, selected)
         except (OSError, TransientSniceError) as exc:
             # requests' exceptions (ReadTimeout, ConnectionError) subclass OSError.
             last_error = exc
-        if attempt + 1 < selected.attempts:
-            sleeper(selected.backoff_s * (2**attempt))
+        if attempt + 1 < _ATTEMPTS:
+            sleeper(_BACKOFF_S * (2**attempt))
     raise TransientSniceError(
-        f"SNICE index unavailable after {selected.attempts} attempts: {last_error}"
+        f"SNICE index unavailable after {_ATTEMPTS} attempts: {last_error}"
     ) from last_error
 
 
