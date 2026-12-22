@@ -1,12 +1,7 @@
 name: pr-labeler
 
-# GitHub bloquea pull_request_target por defecto en repositorios públicos desde el
-# 2 de diciembre de 2026: cada corrida terminaba en startup_failure sin jobs.
-# Con pull_request el token puede escribir etiquetas en PRs de ramas de este
-# repositorio. En forks y en Dependabot el token es de solo lectura, así que el
-# job se omite ahí en vez de fallar.
 on:
-  pull_request:
+  pull_request_target:
     types:
       - opened
       - synchronize
@@ -23,7 +18,6 @@ concurrency:
 jobs:
   label:
     name: pr-labeler
-    if: github.event.pull_request.head.repo.full_name == github.repository && github.actor != 'dependabot[bot]'
     runs-on: ubuntu-latest
     timeout-minutes: 5
 
