@@ -54,13 +54,17 @@ CONTRIBUCIONES EN IMPORTACIÓN DEFINITIVA:
    → Si fracción está en Anexo 9 → IGI = $0
    → Si fracción aplica TLC (T-MEC, TLCUE, etc.) → IGI = tasa preferencial
 
-3. DTA (Derecho de Trámite Aduanero) — CIFRAS NO VERIFICADAS
-   → Tráfico marítimo: 8 al millar sobre VA (mín. $490, máx. $6,685)
-   → Tráfico aéreo: 8 al millar (mín. $490, máx. $6,685)
-   → Tráfico terrestre: 2 al millar (mín. $248, máx. $2,695)
-   (Estas tasas y cuotas no se han contrastado con el art. 49 de la Ley
-   Federal de Derechos vigente y no citan fuente. No usarlas para calcular
-   hasta confirmarlas en la publicación oficial.)
+3. DTA (Derecho de Trámite Aduanero), art. 49 de la Ley Federal de Derechos
+   → Regla general (fr. I): 8 al millar sobre el valor en aduana. La ley no
+     distingue por tipo de tráfico (marítimo, aéreo o terrestre).
+   → Si el 8 al millar da menos que la cuota de la fr. III, se paga esa
+     cuota: $461.61 en 2026 ($462 con ajuste).
+   → Cuotas fijas por operación en 2026, por ejemplo: exportación (fr. V)
+     $462.86; mercancías exentas o temporales para retornar en el mismo
+     estado (fr. IV) $461.61.
+   (Fuente: texto vigente de la LFD, última reforma DOF 13-11-2026, y Anexo 4
+   de la RMF para 2026, DOF 28-12-2025. Las cuotas se actualizan cada 1 de
+   enero: revisar el Anexo 4 del año que corresponda.)
 
 4. IEPS (si aplica por tipo de producto: bebidas alcohólicas, tabacos,
    combustibles, bebidas saborizadas, alimentos con alto contenido calórico)
