@@ -655,3 +655,9 @@ input {
     font-size: 0.78rem;
   }
 }
+
+/* Resumen inicial de cada artículo (como el lead de Wikipedia). */
+.wiki-lead {
+  font-size: 1.1em;
+  color: var(--md-default-fg-color--light);
+}
