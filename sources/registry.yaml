@@ -1252,3 +1252,75 @@ sources:
     allowed_hosts: [www.wto.org, wto.org]
     media_types: [text/html]
     harvest: false
+  - id: mx_sidof_rgce_2026_mod2
+    jurisdiction: MEX
+    title: Segunda Resolución de Modificaciones a las RGCE para 2026 y anexos 1, 2 y 22
+    url: https://sidof.segob.gob.mx/notas/5799243
+    authority: DOF / SIDOF
+    evidence_class: primary_legal
+    allowed_hosts: [sidof.segob.gob.mx, www.dof.gob.mx, dof.gob.mx]
+    media_types: [text/html, application/pdf]
+    harvest: true
+    instrument_id: mx_rgce_2026
+    note_id: '5799243'
+    publication_date: 2026-09-22
+    cadence_days: 365
+    probe:
+      method: GET
+      expected_status: [200]
+      expected_path: /notas/5799243
+      min_bytes: 500
+      reject_if_contains: [Access Denied, Captcha, Iniciar sesion]
+  - id: mx_sidof_decreto_tarifa_20261013
+    jurisdiction: MEX
+    title: Decreto por el que se modifica la Tarifa de la LIGIE (13 de octubre de 2026)
+    url: https://sidof.segob.gob.mx/notas/5800977
+    authority: DOF / SIDOF
+    evidence_class: primary_legal
+    allowed_hosts: [sidof.segob.gob.mx, www.dof.gob.mx, dof.gob.mx]
+    media_types: [text/html, application/pdf]
+    harvest: true
+    instrument_id: mx_ligie
+    note_id: '5800977'
+    publication_date: 2026-10-13
+    cadence_days: 365
+    probe:
+      method: GET
+      expected_status: [200]
+      expected_path: /notas/5800977
+      min_bytes: 500
+      reject_if_contains: [Access Denied, Captcha, Iniciar sesion]
+  - id: mx_sidof_decreto_ley_aduanera_20261023
+    jurisdiction: MEX
+    title: Decreto por el que se reforman y adicionan diversas disposiciones de la Ley Aduanera (23 de octubre de 2026)
+    url: https://sidof.segob.gob.mx/notas/5802077
+    authority: DOF / SIDOF
+    evidence_class: primary_legal
+    allowed_hosts: [sidof.segob.gob.mx, www.dof.gob.mx, dof.gob.mx]
+    media_types: [text/html, application/pdf]
+    harvest: true
+    instrument_id: mx_ley_aduanera
+    note_id: '5802077'
+    publication_date: 2026-10-23
+    cadence_days: 365
+    probe:
+      method: GET
+      expected_status: [200]
+      expected_path: /notas/5802077
+      min_bytes: 500
+      reject_if_contains: [Access Denied, Captcha, Iniciar sesion]
+  - id: mx_sre_tratados
+    jurisdiction: MEX
+    title: Biblioteca Virtual de Tratados Internacionales (SRE)
+    url: https://cja.sre.gob.mx/tratadosmexico/home
+    authority: SRE Consultoria Juridica
+    evidence_class: official_operational
+    allowed_hosts: [cja.sre.gob.mx]
+    media_types: [text/html]
+    harvest: false
+    cadence_days: 90
+    probe:
+      method: GET
+      expected_status: [200]
+      min_bytes: 500
+      reject_if_contains: [Access Denied, Captcha, Iniciar sesion]
