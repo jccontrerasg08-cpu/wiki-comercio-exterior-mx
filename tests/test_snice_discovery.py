@@ -9,6 +9,7 @@ import unittest
 from scripts.schema_validation import load_local_schema, validate_instance
 from scripts.snice_discovery import (
     DiscoveryPolicy,
+    TransientSniceError,
     build_payloads,
     build_state,
     fetch_index_html,
@@ -99,6 +100,70 @@ class SniceDiscoveryTransportTests(unittest.TestCase):
 
         with self.assertRaises(ValueError):
             fetch_index_html(transport, INDEX_URL, policy=policy)
+
+
+class SequenceTransport:
+    """Returns or raises each scripted outcome in order."""
+
+    def __init__(self, outcomes: list[object]) -> None:
+        self.outcomes = list(outcomes)
+        self.calls = 0
+
+    def get(self, url: str, **kwargs):
+        self.calls += 1
+        outcome = self.outcomes.pop(0)
+        if isinstance(outcome, BaseException):
+            raise outcome
+        return outcome
+
+
+class SniceDiscoveryRetryTests(unittest.TestCase):
+    def test_read_timeout_is_retried_with_backoff(self) -> None:
+        sleeps: list[float] = []
+        transport = SequenceTransport(
+            [TimeoutError("read timed out"), FakeResponse(INDEX_HTML.encode())]
+        )
+
+        result = fetch_index_html(transport, INDEX_URL, sleeper=sleeps.append)
+
+        self.assertIn("IMMEX_MAYO2026", result)
+        self.assertEqual(transport.calls, 2)
+        self.assertEqual(sleeps, [5.0])
+
+    def test_transient_http_status_is_retried(self) -> None:
+        sleeps: list[float] = []
+        transport = SequenceTransport(
+            [
+                FakeResponse(b"busy", status_code=503),
+                FakeResponse(b"busy", status_code=429),
+                FakeResponse(INDEX_HTML.encode()),
+            ]
+        )
+
+        result = fetch_index_html(transport, INDEX_URL, sleeper=sleeps.append)
+
+        self.assertIn("PROSEC_MAYO2026", result)
+        self.assertEqual(sleeps, [5.0, 10.0])
+
+    def test_gives_up_after_three_attempts_with_clear_error(self) -> None:
+        transport = SequenceTransport([OSError("reset")] * 3)
+
+        with self.assertRaises(TransientSniceError) as caught:
+            fetch_index_html(transport, INDEX_URL, sleeper=lambda _s: None)
+
+        self.assertIn("after 3 attempts", str(caught.exception))
+        self.assertEqual(transport.calls, 3)
+
+    def test_permanent_errors_are_not_retried(self) -> None:
+        transport = SequenceTransport(
+            [FakeResponse(b"gone", status_code=404), FakeResponse(INDEX_HTML.encode())]
+        )
+
+        with self.assertRaises(ValueError) as caught:
+            fetch_index_html(transport, INDEX_URL, sleeper=lambda _s: None)
+
+        self.assertNotIsInstance(caught.exception, TransientSniceError)
+        self.assertEqual(transport.calls, 1)
 
 
 class SnicePayloadTests(unittest.TestCase):

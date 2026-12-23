@@ -21,6 +21,7 @@ A portal and an archived original serve different purposes: interactive services
 - [Arancel TIGIE](arancel.md) - LIGIE legal sources. Structured tariff tables remain canonical in [arancel-mx](https://github.com/jccontrerasg08-cpu/arancel-mx).
 - [RGCE y anexos](rgce.md) - SIDOF/SAT publications, annexes 1–30 and modifications.
 - [INEGI TIGIE–SCIAN](inegi-tigie-scian.md) - official classifier and source guidance.
+- [Tratados (SRE)](tratados-sre.md) - países con tratados vigentes según la Biblioteca Virtual de la SRE.
 
 ## Interactive and reference portals
 

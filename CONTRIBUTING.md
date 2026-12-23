@@ -42,6 +42,10 @@ Use GitHub's **Rendered prose** diff when a Markdown change is mainly editorial.
 
 These practices retain the useful review ergonomics popularized by GitHub cheat sheets while avoiding legacy Travis CI, Jekyll-only, or `hub`-specific workflows that do not belong to this repository.
 
+## Ficha de cada artículo
+
+Cada artículo de `docs/wiki/` muestra arriba un resumen (su `description`) y una ficha que el gancho `hooks/wiki_ficha.py` arma con `sources/page_metadata.yaml`: última revisión, revisión jurídica, instrumentos y fuentes registradas. Si `reviewed_at` tiene más de 90 días, la ficha sale como advertencia. Al revisar un artículo contra su fuente oficial, actualiza `reviewed_at` en ese archivo; no pongas una fecha sin haber hecho la revisión. Al final, la sección "Páginas que enlazan aquí" se genera sola.
+
 ## Required local verification
 
 ```bash
