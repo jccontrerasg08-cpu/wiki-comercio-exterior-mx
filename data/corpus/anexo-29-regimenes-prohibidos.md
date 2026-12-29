@@ -1,6 +1,6 @@
 # Anexo 29 — Mercancías que NO pueden Destinarse a Determinados Regímenes Aduaneros (RGCE 2026)
 
-> **Pendiente de integrar:** este resumen no incorpora las Resoluciones de Modificaciones 3ª (DOF 23-11-2026) a las RGCE 2026, que modifican lo que aquí se resume. Consulta las notas en [RGCE y anexos (SIDOF)](https://jccontrerasg08-cpu.github.io/wiki-comercio-exterior-mx/catalog/mexico/rgce/) antes de usarlo.
+> **Pendiente de integrar:** el cuerpo de este resumen describe la versión base y no integra las Resoluciones de Modificaciones 3ª (DOF 23-11-2026) a las RGCE 2026. Sus cambios principales están en «Cambios publicados después de la versión base», al final. Consulta las notas en [RGCE y anexos (SIDOF)](https://jccontrerasg08-cpu.github.io/wiki-comercio-exterior-mx/catalog/mexico/rgce/) antes de usarlo.
 
 **URL oficial (texto original):** https://www.sat.gob.mx/minisitio/NormatividadRMFyRGCE/documentos2026/rgce/anexos/Anexo29delasRGCEpara2026.pdf
 **1ra Modificación (20-05-2026):** https://www.sat.gob.mx/minisitio/NormatividadRMFyRGCE/documentos2026/rgce/anexos/1ra_modificacionAnexo29delasRGCEpara2026.pdf
@@ -91,3 +91,9 @@ NO aparece en ninguna sección → Puede destinarse al régimen solicitado
 | 27-12-2025 | RGCE 2026 (texto original) | Publicación inicial — lista de petrolíferos en Sección F.I |
 | 20-05-2026 | 1ra Modificación RGCE 2026 | Adición de Sección F.II: fracción 3811.21.07 (aditivos lubricantes a granel) excluida del depósito fiscal |
 | Pendiente DOF | 2da Modificación RGCE 2026 | Ver versión anticipada del 23-04-2026 — posibles adiciones adicionales |
+
+## Cambios publicados después de la versión base
+
+Resumen tomado del texto de cada resolución en el DOF. El resto de la página sigue describiendo la versión base; ante cualquier diferencia manda el DOF. Pendiente de revisión legal.
+
+- **Segunda Modificación** ([3ª Resolución, DOF 23-11-2026](https://dof.gob.mx/nota_detalle.php?codigo=5804604&fecha=23/11/2026), en vigor el 24-11-2026): publica de nuevo el título del anexo y el encabezado de su fracción I, que nombran cuatro regímenes: importación temporal para elaboración, transformación o reparación en programas de maquila o de exportación; depósito fiscal; elaboración, transformación o reparación en recinto fiscalizado; y recinto fiscalizado estratégico. Las fracciones II y III quedan igual. La lista de fracciones de la fracción I se publica como tabla en el DOF; revísala ahí antes de usarla.
