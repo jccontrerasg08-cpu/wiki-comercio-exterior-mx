@@ -75,3 +75,21 @@ class RgceTimelineTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class Rgce2027HandoverTests(unittest.TestCase):
+    """RGCE 2027 (DOF 29-12-2026, nota 5809155): vigentes del 1-1-2027 al 31-12-2027."""
+
+    def test_2026_ends_and_2027_starts_without_gap_or_overlap(self):
+        instruments = {item["id"]: item for item in _load("instruments.yaml")["instruments"]}
+        old, new = instruments["mx_rgce_2026"], instruments["mx_rgce_2027"]
+        self.assertEqual(str(old["effective_to"]), "2026-12-31")
+        self.assertEqual(str(new["effective_from"]), "2027-01-01")
+        self.assertEqual(str(new["effective_to"]), "2027-12-31")
+        self.assertEqual(new["status"], "pending_review")
+        source = {item["id"]: item for item in _load("registry.yaml")["sources"]}["mx_sidof_rgce_2027"]
+        self.assertEqual(str(source["note_id"]), "5809155")
+        self.assertEqual(str(source["publication_date"]), "2026-12-29")
+        self.assertIn("mx_sidof_rgce_2026", sources_effective_on(old, date(2026, 12, 31)))
+        self.assertNotIn("mx_sidof_rgce_2026", sources_effective_on(old, date(2027, 1, 1)))
+        self.assertIn("mx_sidof_rgce_2027", sources_effective_on(new, date(2027, 1, 1)))

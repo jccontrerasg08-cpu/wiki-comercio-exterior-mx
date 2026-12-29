@@ -76,6 +76,7 @@ Transport availability is not a legal-status decision. Publication events are re
 | `mx_sidof_rgce_2025_mod1`<br>Primera Modificacion RGCE 2025 y anexos 1, 2, 19 y 22 | MEX | primary_legal | mx_rgce_2025 / superseded | yes | 365 | 2025-04-07 | [open](https://sidof.segob.gob.mx/notas/5754200) |
 | `mx_sidof_rgce_2026_mod1`<br>Primera Modificacion RGCE 2026 | MEX | primary_legal | mx_rgce_2026 / current | yes | 365 | 2026-05-14 | [open](https://sidof.segob.gob.mx/notas/5787425) |
 | `mx_sidof_rgce_2025_mod5`<br>Quinta Modificacion RGCE 2025 y anexos 1, 2 y 5 | MEX | primary_legal | mx_rgce_2025 / superseded | yes | 365 | 2025-10-21 | [open](https://sidof.segob.gob.mx/notas/5770439) |
+| `mx_sidof_rgce_2027`<br>Reglas Generales de Comercio Exterior para 2027 y sus Anexos 13 y 22 | MEX | primary_legal | mx_rgce_2027 / pending_review | yes | 365 | 2026-12-29 | [open](https://sidof.segob.gob.mx/notas/5809155) |
 | `mx_sidof_reglas_se_2022`<br>Reglas y criterios de comercio exterior de la Secretaria de Economia | MEX | primary_legal | mx_reglas_criterios_se / current | yes | 365 | 2022-05-09 | [open](https://sidof.segob.gob.mx/notas/5651333) |
 | `mx_sidof_rgce_2025_body`<br>RGCE 2025 y Anexo 13 | MEX | primary_legal | mx_rgce_2025 / superseded | yes | 365 | 2024-12-30 | [open](https://sidof.segob.gob.mx/notas/5746326) |
 | `mx_sidof_rgce_2026`<br>RGCE 2026 y Anexo 13 | MEX | primary_legal | mx_rgce_2026 / current | yes | 365 | 2025-12-27 | [open](https://sidof.segob.gob.mx/notas/5777199) |

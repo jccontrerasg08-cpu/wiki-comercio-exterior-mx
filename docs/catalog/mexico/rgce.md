@@ -9,8 +9,23 @@ Notas del Diario Oficial vía SIDOF. El cuerpo legal vive en el iframe `https://
 
 ## Contents
 
+- [RGCE 2027](#rgce-2027)
 - [RGCE 2026](#rgce-2026)
 - [RGCE 2025](#rgce-2025)
+
+## RGCE 2027
+
+Publicadas en el DOF el 29-12-2026. Pendientes de revisión legal en esta wiki.
+
+| Qué | Nota SIDOF | Id |
+|---|---|---|
+| RGCE 2027 y Anexos 13 y 22 | [5809155](https://sidof.segob.gob.mx/notas/5809155) | `mx_sidof_rgce_2027` |
+
+Lo que dicen sus transitorios, según el texto del DOF ([nota 5809155](https://dof.gob.mx/nota_detalle.php?codigo=5809155&fecha=29/12/2026)):
+
+- **Vigencia:** entran en vigor el 1 de enero de 2027 y están vigentes hasta el 31 de diciembre de 2027 (Transitorio Primero). Las RGCE 2026 están vigentes hasta el 31 de diciembre de 2026 (su propio Transitorio Primero).
+- **Anexos:** con esta publicación salen los Anexos 13 y 22. Mientras no se publiquen los demás anexos de 2027, siguen aplicando los Anexos de las RGCE 2026 (Transitorio Segundo).
+- **Fechas que vienen de 2026:** la opción del Resolutivo Segundo de la 3ª Resolución de 2026 para importación definitiva sigue hasta el 14 de enero de 2027 (Transitorio Séptimo). Las reglas 1.9.8., 1.9.9., 1.9.20. y 1.9.21. siguen esperando que la ANAM habilite sus sistemas (Transitorio Octavo). La regla 3.1.43. se aplica en las operaciones que dé a conocer la ANAM (Transitorio Noveno).
 
 ## RGCE 2026
 

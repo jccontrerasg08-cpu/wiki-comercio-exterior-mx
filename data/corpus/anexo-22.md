@@ -1,5 +1,7 @@
 # Anexo 22 — Instructivo para el Llenado del Pedimento (RGCE 2026)
 
+> **Desde el 1 de enero de 2027 aplica el Anexo 22 de las RGCE 2027**, publicado con ellas en el DOF el 29-12-2026. Esta página describe el de 2026 y queda como referencia histórica. Consulta [RGCE y anexos (SIDOF)](https://jccontrerasg08-cpu.github.io/wiki-comercio-exterior-mx/catalog/mexico/rgce/#rgce-2027).
+
 > **Pendiente de integrar:** el cuerpo de este resumen describe la versión base y no integra las Resoluciones de Modificaciones 2ª (DOF 22-09-2026) y 3ª (DOF 23-11-2026) a las RGCE 2026. Sus cambios principales están en «Cambios publicados después de la versión base», al final. Consulta las notas en [RGCE y anexos (SIDOF)](https://jccontrerasg08-cpu.github.io/wiki-comercio-exterior-mx/catalog/mexico/rgce/) antes de usarlo.
 
 **Fuente oficial:** SAT / DOF 15-01-2026
