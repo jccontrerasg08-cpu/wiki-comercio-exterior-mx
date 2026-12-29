@@ -1271,6 +1271,44 @@ sources:
       expected_path: /notas/5799243
       min_bytes: 500
       reject_if_contains: [Access Denied, Captcha, Iniciar sesion]
+  - id: mx_sidof_rgce_2026_mod3
+    jurisdiction: MEX
+    title: Tercera Resolución de Modificaciones a las RGCE para 2026 y anexos 1, 18, 21, 22 y 29
+    url: https://sidof.segob.gob.mx/notas/5804604
+    authority: DOF / SIDOF
+    evidence_class: primary_legal
+    allowed_hosts: [sidof.segob.gob.mx, www.dof.gob.mx, dof.gob.mx]
+    media_types: [text/html, application/pdf]
+    harvest: true
+    instrument_id: mx_rgce_2026
+    note_id: '5804604'
+    publication_date: 2026-11-23
+    cadence_days: 365
+    probe:
+      method: GET
+      expected_status: [200]
+      expected_path: /notas/5804604
+      min_bytes: 500
+      reject_if_contains: [Access Denied, Captcha, Iniciar sesion]
+  - id: mx_sidof_rgce_2026_mod4
+    jurisdiction: MEX
+    title: Cuarta Resolución de Modificaciones a las RGCE para 2026 y Anexo 2
+    url: https://sidof.segob.gob.mx/notas/5806775
+    authority: DOF / SIDOF
+    evidence_class: primary_legal
+    allowed_hosts: [sidof.segob.gob.mx, www.dof.gob.mx, dof.gob.mx]
+    media_types: [text/html, application/pdf]
+    harvest: true
+    instrument_id: mx_rgce_2026
+    note_id: '5806775'
+    publication_date: 2026-12-07
+    cadence_days: 365
+    probe:
+      method: GET
+      expected_status: [200]
+      expected_path: /notas/5806775
+      min_bytes: 500
+      reject_if_contains: [Access Denied, Captcha, Iniciar sesion]
   - id: mx_sidof_decreto_tarifa_20261013
     jurisdiction: MEX
     title: Decreto por el que se modifica la Tarifa de la LIGIE (13 de octubre de 2026)

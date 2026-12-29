@@ -75,7 +75,7 @@ class RagEvaluationTests(unittest.TestCase):
     def test_repository_documents_include_governed_content(self):
         documents = documents_from_repository(Path(__file__).resolve().parents[1])
         rla = next(item for item in documents if item["source_id"] == "mx_sidof_rla_reform_20260223")
-        self.assertIn("agencias aduanales", rla["text"].casefold())
+        self.assertIn("agencia aduanal", rla["text"].casefold())
 
     def test_grouped_source_uses_governed_page_titles_for_search(self):
         with tempfile.TemporaryDirectory() as temp_dir:

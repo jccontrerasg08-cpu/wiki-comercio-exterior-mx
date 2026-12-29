@@ -1,5 +1,7 @@
 # Anexo 1 — Formatos y Modelos de Comercio Exterior (RGCE 2026)
 
+> **Pendiente de integrar:** este resumen no incorpora las Resoluciones de Modificaciones 2ª (DOF 22-09-2026) y 3ª (DOF 23-11-2026) a las RGCE 2026, que modifican lo que aquí se resume. Consulta las notas en [RGCE y anexos (SIDOF)](https://jccontrerasg08-cpu.github.io/wiki-comercio-exterior-mx/catalog/mexico/rgce/) antes de usarlo.
+
 **URL oficial:** https://www.sat.gob.mx/minisitio/NormatividadRMFyRGCE/documentos2026/rgce/anexos/Anexo1delasRGCEpara2026.pdf
 **Publicado:** 08-01-2026 | **DOF:** 08-01-2026
 **Portal de actualizaciones:** https://www.sat.gob.mx/minisitio/NormatividadRMFyRGCE/normatividad_rmf_rgce2026.html

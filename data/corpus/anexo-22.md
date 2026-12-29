@@ -1,5 +1,7 @@
 # Anexo 22 — Instructivo para el Llenado del Pedimento (RGCE 2026)
 
+> **Pendiente de integrar:** este resumen no incorpora las Resoluciones de Modificaciones 2ª (DOF 22-09-2026) y 3ª (DOF 23-11-2026) a las RGCE 2026, que modifican lo que aquí se resume. Consulta las notas en [RGCE y anexos (SIDOF)](https://jccontrerasg08-cpu.github.io/wiki-comercio-exterior-mx/catalog/mexico/rgce/) antes de usarlo.
+
 **Fuente oficial:** SAT / DOF 15-01-2026
 **Fundamento:** Arts. 2o. fracc. XVI, 6o., 36, 36-A, 37, 37-A y 39 de la Ley Aduanera; art. 6o. del Reglamento; regla 3.1.41. RGCE 2026
 **URL oficial (PDF completo):** https://www.sat.gob.mx/minisitio/NormatividadRMFyRGCE/documentos2026/rgce/anexos/Anexo22delasRGCEpara2026.pdf
