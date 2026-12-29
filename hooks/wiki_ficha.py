@@ -49,8 +49,14 @@ def _as_date(value: object) -> date | None:
         return None
 
 
-def build_ficha(meta: dict, instruments: dict[str, str], sources: dict[str, str], today: date) -> str:
-    """Markdown de la ficha, solo con campos que el registro trae."""
+def build_ficha(
+    meta: dict, instruments: dict[str, str], sources: dict[str, str], today: date, ended: dict[str, date] | None = None
+) -> str:
+    """Markdown de la ficha, solo con campos que el registro trae.
+
+    ``ended`` da el fin de vigencia (effective_to) de cada instrumento: si ya pasó,
+    la ficha avisa que la página cita un instrumento que ya no está vigente.
+    """
     reviewed = _as_date(meta.get("reviewed_at"))
     age = (today - reviewed).days if reviewed else None
     stale = age is None or age > STALE_DAYS
@@ -66,10 +72,22 @@ def build_ficha(meta: dict, instruments: dict[str, str], sources: dict[str, str]
     names = [instruments.get(i, i) for i in meta.get("instrument_ids") or []]
     if names:
         lines.append("- **Instrumentos:** " + " · ".join(names))
+    gone = [
+        f"{instruments.get(i, i)} (vigente hasta {_dmy(end)})"
+        for i in meta.get("instrument_ids") or []
+        if (end := (ended or {}).get(i)) and end < today
+    ]
+    if gone:
+        lines.append("- **Ya no vigente:** " + " · ".join(gone) + ". Revisa el instrumento que lo sustituye.")
     if meta.get("source_ids"):
         state = SOURCE_STATUS.get(str(meta.get("source_status")), "sin dato")
         lines.append(f"- **Fuentes registradas:** {len(meta['source_ids'])} ({state})")
-    kind, title = ("warning", f"Ficha · revisión con más de {STALE_DAYS} días") if stale else ("abstract", "Ficha")
+    if gone:
+        kind, title = "warning", "Ficha · cita un instrumento que ya no está vigente"
+    elif stale:
+        kind, title = "warning", f"Ficha · revisión con más de {STALE_DAYS} días"
+    else:
+        kind, title = "abstract", "Ficha"
     body = "\n".join("    " + line for line in lines)
     return f'!!! {kind} "{title}"\n\n{body}\n'
 
@@ -121,7 +139,9 @@ def on_config(config, **kwargs):
     load = lambda name: yaml.safe_load((root / "sources" / name).read_text(encoding="utf-8"))
     pages = {p["path"].removeprefix("docs/"): p for p in load("page_metadata.yaml")["pages"]}
     _state["meta"] = pages
-    _state["instruments"] = {i["id"]: i.get("title", i["id"]) for i in load("instruments.yaml")["instruments"]}
+    instruments = load("instruments.yaml")["instruments"]
+    _state["instruments"] = {i["id"]: i.get("title", i["id"]) for i in instruments}
+    _state["ended"] = {i["id"]: end for i in instruments if (end := _as_date(i.get("effective_to")))}
     _state["sources"] = {s["id"]: s.get("title", s["id"]) for s in load("registry.yaml")["sources"]}
     return config
 
@@ -145,7 +165,7 @@ def on_page_markdown(markdown, page, config, files, **kwargs):
     meta = _state.get("meta", {}).get(src)
     if not meta or meta.get("content_type") != "wiki_explainer" or src == "wiki/index.md":
         return markdown
-    ficha = build_ficha(meta, _state["instruments"], _state["sources"], build_date())
+    ficha = build_ficha(meta, _state["instruments"], _state["sources"], build_date(), _state.get("ended"))
     titles = _state.get("titles", {})
     linked = [(other, titles.get(other, other)) for other in _state.get("backlinks", {}).get(src, [])]
     return decorate(markdown, src, page.meta.get("description"), ficha, linked)

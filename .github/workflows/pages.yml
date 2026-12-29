@@ -4,6 +4,9 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  # Recompila a diario para que la ficha avise el día en que un instrumento deja de estar vigente.
+  schedule:
+    - cron: "17 7 * * *"
 
 permissions:
   contents: read
