@@ -1,6 +1,6 @@
 # Anexo 18 — Mercancías que NO pueden ser Objeto del Régimen Aduanero de Depósito Fiscal (RGCE 2026)
 
-> **Pendiente de integrar:** este resumen no incorpora las Resoluciones de Modificaciones 3ª (DOF 23-11-2026) a las RGCE 2026, que modifican lo que aquí se resume. Consulta las notas en [RGCE y anexos (SIDOF)](https://jccontrerasg08-cpu.github.io/wiki-comercio-exterior-mx/catalog/mexico/rgce/) antes de usarlo.
+> **Pendiente de integrar:** el cuerpo de este resumen describe la versión base y no integra las Resoluciones de Modificaciones 3ª (DOF 23-11-2026) a las RGCE 2026. Sus cambios principales están en «Cambios publicados después de la versión base», al final. Consulta las notas en [RGCE y anexos (SIDOF)](https://jccontrerasg08-cpu.github.io/wiki-comercio-exterior-mx/catalog/mexico/rgce/) antes de usarlo.
 
 **URL oficial:** https://www.sat.gob.mx/minisitio/NormatividadRMFyRGCE/documentos2026/rgce/anexos/Anexo18delasRGCEpara2026.pdf
 **Publicado:** 14-01-2026 | **DOF:** 14-01-2026
@@ -34,3 +34,9 @@ Se incorporó la fracción **3811.21.07** (Aditivos para aceites lubricantes cua
 - Armas, explosivos y materiales bélicos
 - Ciertos aditivos y químicos a granel
 (Verificar lista completa en el PDF oficial)
+
+## Cambios publicados después de la versión base
+
+Resumen tomado del texto de cada resolución en el DOF. El resto de la página sigue describiendo la versión base; ante cualquier diferencia manda el DOF. Pendiente de revisión legal.
+
+- **Primera Modificación** ([3ª Resolución, DOF 23-11-2026](https://dof.gob.mx/nota_detalle.php?codigo=5804604&fecha=23/11/2026), en vigor el 24-11-2026): la fracción XII del Anexo 18 queda como «Las listadas en el Anexo 29, fracciones I y II». Revisa también la página del Anexo 29.
