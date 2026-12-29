@@ -14,7 +14,7 @@ Before asking the repository owner for a document, re-check the official source,
 - Explicit external-only decisions: 0
 - Superseded-only sources kept out of auto-request: 12
 - Outside conservative auto-request scope: 41
-- Missing primary originals requiring review: 3
+- Missing primary originals requiring review: 4
 
 ## Request queue
 
@@ -23,6 +23,7 @@ Before asking the repository owner for a document, re-check the official source,
 | `mx_sidof_rgce_2026_mod2`<br>Segunda Resolución de Modificaciones a las RGCE para 2026 y anexos 1, 2 y 22 | DOF / SIDOF | 2026-09-22 | mx_rgce_2026 | Canonical source registry entry and official URL, but no matching manifest, verified official equivalence, or explicit archive state. | A preserved primary/consolidated original, verified official equivalent, or explicit documented storage exception. | Needed to make this active legal source reproducible and auditable without relying only on an external URL. |
 | `mx_sidof_rgce_2026_mod3`<br>Tercera Resolución de Modificaciones a las RGCE para 2026 y anexos 1, 18, 21, 22 y 29 | DOF / SIDOF | 2026-11-23 | mx_rgce_2026 | Canonical source registry entry and official URL, but no matching manifest, verified official equivalence, or explicit archive state. | A preserved primary/consolidated original, verified official equivalent, or explicit documented storage exception. | Needed to make this active legal source reproducible and auditable without relying only on an external URL. |
 | `mx_sidof_rgce_2026_mod4`<br>Cuarta Resolución de Modificaciones a las RGCE para 2026 y Anexo 2 | DOF / SIDOF | 2026-12-07 | mx_rgce_2026 | Canonical source registry entry and official URL, but no matching manifest, verified official equivalence, or explicit archive state. | A preserved primary/consolidated original, verified official equivalent, or explicit documented storage exception. | Needed to make this active legal source reproducible and auditable without relying only on an external URL. |
+| `mx_sidof_rgce_2027`<br>Reglas Generales de Comercio Exterior para 2027 y sus Anexos 13 y 22 | DOF / SIDOF | 2026-12-29 | mx_rgce_2027 | Canonical source registry entry and official URL, but no matching manifest, verified official equivalence, or explicit archive state. | A preserved primary/consolidated original, verified official equivalent, or explicit documented storage exception. | Needed to make this active legal source reproducible and auditable without relying only on an external URL. |
 
 ## Interpretation
 

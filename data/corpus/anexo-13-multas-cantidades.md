@@ -9,6 +9,8 @@ legal_checked_at: 2026-08-14
 
 # Anexo 13 — Multas y Cantidades Actualizadas que Establece la Ley Aduanera y su Reglamento (RGCE 2026)
 
+> **Desde el 1 de enero de 2027 aplica el Anexo 13 de las RGCE 2027**, publicado con ellas en el DOF el 29-12-2026. Esta página describe el de 2026 y queda como referencia histórica. Consulta [RGCE y anexos (SIDOF)](https://jccontrerasg08-cpu.github.io/wiki-comercio-exterior-mx/catalog/mexico/rgce/#rgce-2027).
+
 **Fuente oficial:** DOF 27-12-2025 (RGCE para 2026 y Anexo 13)
 **Vigencia:** 1 de enero de 2026 al 31 de diciembre de 2026
 **Fundamento:** Arts. 5o. de la Ley Aduanera y 2o. del Reglamento; regla 1.1.6. de las RGCE 2026 (la fracción XII —nueva en 2026— referencia estas cantidades)

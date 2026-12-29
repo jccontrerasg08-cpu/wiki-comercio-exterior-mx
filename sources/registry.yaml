@@ -1309,6 +1309,25 @@ sources:
       expected_path: /notas/5806775
       min_bytes: 500
       reject_if_contains: [Access Denied, Captcha, Iniciar sesion]
+  - id: mx_sidof_rgce_2027
+    jurisdiction: MEX
+    title: Reglas Generales de Comercio Exterior para 2027 y sus Anexos 13 y 22
+    url: https://sidof.segob.gob.mx/notas/5809155
+    authority: DOF / SIDOF
+    evidence_class: primary_legal
+    allowed_hosts: [sidof.segob.gob.mx, www.dof.gob.mx, dof.gob.mx]
+    media_types: [text/html, application/pdf]
+    harvest: true
+    instrument_id: mx_rgce_2027
+    note_id: '5809155'
+    publication_date: 2026-12-29
+    cadence_days: 365
+    probe:
+      method: GET
+      expected_status: [200]
+      expected_path: /notas/5809155
+      min_bytes: 500
+      reject_if_contains: [Access Denied, Captcha, Iniciar sesion]
   - id: mx_sidof_decreto_tarifa_20261013
     jurisdiction: MEX
     title: Decreto por el que se modifica la Tarifa de la LIGIE (13 de octubre de 2026)
