@@ -36,6 +36,7 @@ jobs:
           path: |
             .source-health-state.yaml
             .snice-state.json
+            .tavily-usage.json
           key: source-health-state-${{ github.run_id }}-${{ github.run_attempt }}
           restore-keys: source-health-state-
       - name: Run due bounded probes
@@ -48,6 +49,17 @@ jobs:
           --state .source-health-state.yaml
           --state-output .source-health-state.yaml
           --output source-health.json
+      - name: Propose moved pages for failing sources
+        if: steps.probe.outcome == 'failure'
+        continue-on-error: true
+        env:
+          TAVILY_API_KEY: ${{ secrets.TAVILY_API_KEY }}
+        run: >-
+          python -m scripts.source_relocate
+          --results source-health.json
+          --state .source-health-state.yaml
+          --usage .tavily-usage.json
+          --output source-relocation.md
       - name: Discover new SIDOF candidates
         id: watch
         continue-on-error: true
@@ -70,6 +82,7 @@ jobs:
           path: |
             .source-health-state.yaml
             .snice-state.json
+            .tavily-usage.json
           key: source-health-state-${{ github.run_id }}-${{ github.run_attempt }}
       - name: Upload monitoring reports
         if: always()
@@ -78,10 +91,12 @@ jobs:
           name: official-source-health-${{ github.run_id }}
           path: |
             source-health.json
+            source-relocation.md
             legal-watch.json
             snice-intelligence/*.json
             .source-health-state.yaml
             .snice-state.json
+            .tavily-usage.json
           retention-days: 14
           if-no-files-found: warn
       - name: Open or update one review issue
@@ -94,7 +109,9 @@ jobs:
           script: |
             const title = "[legal-monitor] Official source review required";
             const snice = process.env.SNICE_OUTCOME === "failure" ? " SNICE document discovery also failed." : "";
-            const body = `The bounded monitor found a transport problem, a discovery problem, or ${process.env.CANDIDATE_COUNT || "new"} SIDOF candidate(s).${snice} Review run ${context.runId}. Do not change legal status from this result alone.`;
+            const fs = require("fs");
+            const relocation = fs.existsSync("source-relocation.md") ? "\n\n" + fs.readFileSync("source-relocation.md", "utf8") : "";
+            const body = `The bounded monitor found a transport problem, a discovery problem, or ${process.env.CANDIDATE_COUNT || "new"} SIDOF candidate(s).${snice} Review run ${context.runId}. Do not change legal status from this result alone.${relocation}`;
             const { data } = await github.rest.issues.listForRepo({
               owner: context.repo.owner,
               repo: context.repo.repo,
