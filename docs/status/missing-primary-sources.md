@@ -13,12 +13,16 @@ Before asking the repository owner for a document, re-check the official source,
 - Explicit source archive metadata: 0
 - Explicit external-only decisions: 0
 - Superseded-only sources kept out of auto-request: 12
-- Outside conservative auto-request scope: 42
-- Missing primary originals requiring review: 0
+- Outside conservative auto-request scope: 41
+- Missing primary originals requiring review: 3
 
 ## Request queue
 
-No genuinely missing primary-source originals were identified by this conservative audit.
+| Source | Authority | Published | Instrument(s) | What the repository has | What is missing | Why it is needed |
+|---|---|---|---|---|---|---|
+| `mx_sidof_rgce_2026_mod2`<br>Segunda Resolución de Modificaciones a las RGCE para 2026 y anexos 1, 2 y 22 | DOF / SIDOF | 2026-09-22 | mx_rgce_2026 | Canonical source registry entry and official URL, but no matching manifest, verified official equivalence, or explicit archive state. | A preserved primary/consolidated original, verified official equivalent, or explicit documented storage exception. | Needed to make this active legal source reproducible and auditable without relying only on an external URL. |
+| `mx_sidof_rgce_2026_mod3`<br>Tercera Resolución de Modificaciones a las RGCE para 2026 y anexos 1, 18, 21, 22 y 29 | DOF / SIDOF | 2026-11-23 | mx_rgce_2026 | Canonical source registry entry and official URL, but no matching manifest, verified official equivalence, or explicit archive state. | A preserved primary/consolidated original, verified official equivalent, or explicit documented storage exception. | Needed to make this active legal source reproducible and auditable without relying only on an external URL. |
+| `mx_sidof_rgce_2026_mod4`<br>Cuarta Resolución de Modificaciones a las RGCE para 2026 y Anexo 2 | DOF / SIDOF | 2026-12-07 | mx_rgce_2026 | Canonical source registry entry and official URL, but no matching manifest, verified official equivalence, or explicit archive state. | A preserved primary/consolidated original, verified official equivalent, or explicit documented storage exception. | Needed to make this active legal source reproducible and auditable without relying only on an external URL. |
 
 ## Interpretation
 

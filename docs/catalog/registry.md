@@ -58,6 +58,7 @@ Transport availability is not a legal-status decision. Publication events are re
 | `mx_sidof_rgce_2026_mod1_anexos`<br>Anexos 5, 22 y 29 Primera Modificacion RGCE 2026 | MEX | primary_legal | mx_rgce_2026 / current | yes | 365 | 2026-05-20 | [open](https://sidof.segob.gob.mx/notas/5787982) |
 | `mx_sidof_immex_suspension_2026`<br>Aviso IMMEX de programas suspendidos por reporte anual 2025 | MEX | official_administrative | mx_programa_immex / partial | yes | 365 | 2026-06-30 | [open](https://sidof.segob.gob.mx/notas/5792091) |
 | `mx_sidof_rgce_2025_mod4`<br>Cuarta Modificacion RGCE 2025 | MEX | primary_legal | mx_rgce_2025 / superseded | yes | 365 | 2025-07-28 | [open](https://sidof.segob.gob.mx/notas/5763997) |
+| `mx_sidof_rgce_2026_mod4`<br>Cuarta Resolución de Modificaciones a las RGCE para 2026 y Anexo 2 | MEX | primary_legal | mx_rgce_2026 / current | yes | 365 | 2026-12-07 | [open](https://sidof.segob.gob.mx/notas/5806775) |
 | `mx_sidof_ligie_prosec_20260423`<br>Decreto de modificacion a la TIGIE y PROSEC de 23 de abril de 2026 | MEX | primary_legal | mx_ligie / current<br>mx_programa_prosec / partial | yes | 365 | 2026-04-23 | [open](https://sidof.segob.gob.mx/notas/5785818) |
 | `mx_sidof_lce_reform_20260501`<br>Decreto de reforma a la Ley de Comercio Exterior en materia agroexportadora | MEX | primary_legal | mx_ley_comercio_exterior / current | yes | 365 | 2026-05-01 | [open](https://sidof.segob.gob.mx/notas/5786538) |
 | `mx_sidof_immex_reform_20241219`<br>Decreto de reforma al Programa IMMEX de 19 de diciembre de 2024 | MEX | primary_legal | mx_programa_immex / partial | yes | 365 | 2024-12-19 | [open](https://sidof.segob.gob.mx/notas/5745788) |
@@ -83,6 +84,7 @@ Transport availability is not a legal-status decision. Publication events are re
 | `mx_sidof_rgce_2025_mod7`<br>Septima Modificacion RGCE 2025 y Anexo 2 | MEX | primary_legal | mx_rgce_2025 / superseded | yes | 365 | 2025-12-16 | [open](https://sidof.segob.gob.mx/notas/5776301) |
 | `mx_sidof_rgce_2025_mod6`<br>Sexta Modificacion RGCE 2025 | MEX | primary_legal | mx_rgce_2025 / superseded | yes | 365 | 2025-10-23 | [open](https://sidof.segob.gob.mx/notas/5770661) |
 | `mx_sidof_rgce_2025_mod3`<br>Tercera Modificacion RGCE 2025 y anexos 1, 2, 4, 10, 22 y 29 | MEX | primary_legal | mx_rgce_2025 / superseded | yes | 365 | 2025-05-29 | [open](https://sidof.segob.gob.mx/notas/5758614) |
+| `mx_sidof_rgce_2026_mod3`<br>Tercera Resolución de Modificaciones a las RGCE para 2026 y anexos 1, 18, 21, 22 y 29 | MEX | primary_legal | mx_rgce_2026 / current | yes | 365 | 2026-11-23 | [open](https://sidof.segob.gob.mx/notas/5804604) |
 
 ## Douane
 

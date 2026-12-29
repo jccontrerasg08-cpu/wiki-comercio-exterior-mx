@@ -112,27 +112,45 @@ instruments:
     publication_date: 2025-12-27
     effective_from: 2026-01-01
     effective_to: null
-    current_through: 2026-08-15
+    current_through: 2026-12-28
     consolidated_source_id: mx_sidof_rgce_2026
     events:
       - source_id: mx_sidof_rgce_2026_anexo_1
         relation: has_annex
         effective_from: 2026-01-08
+        annexes: [1]
       - source_id: mx_sidof_rgce_2026_anexo_2
         relation: has_annex
         effective_from: 2026-01-12
+        annexes: [2]
       - source_id: mx_sidof_rgce_2026_anexos_3_20
         relation: has_annex
         effective_from: 2026-01-14
+        annexes: [3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 14, 15, 16, 17, 18, 19, 20]
       - source_id: mx_sidof_rgce_2026_anexos_21_30
         relation: has_annex
         effective_from: 2026-01-15
+        annexes: [21, 22, 23, 24, 25, 26, 27, 28, 29, 30]
       - source_id: mx_sidof_rgce_2026_mod1
         relation: amends
         effective_from: 2026-05-15
+        annexes: []
       - source_id: mx_sidof_rgce_2026_mod1_anexos
         relation: has_annex
         effective_from: 2026-05-22
+        annexes: [5, 22, 29]
+      - source_id: mx_sidof_rgce_2026_mod2
+        relation: amends
+        effective_from: 2026-09-23
+        annexes: [1, 2, 22]
+      - source_id: mx_sidof_rgce_2026_mod3
+        relation: amends
+        effective_from: 2026-11-24
+        annexes: [1, 18, 21, 22, 29]
+      - source_id: mx_sidof_rgce_2026_mod4
+        relation: amends
+        effective_from: 2026-12-08
+        annexes: [2]
 
   - id: mx_ley_comercio_exterior
     jurisdiction: MEX

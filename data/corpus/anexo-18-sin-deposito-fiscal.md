@@ -1,5 +1,7 @@
 # Anexo 18 — Mercancías que NO pueden ser Objeto del Régimen Aduanero de Depósito Fiscal (RGCE 2026)
 
+> **Pendiente de integrar:** este resumen no incorpora las Resoluciones de Modificaciones 3ª (DOF 23-11-2026) a las RGCE 2026, que modifican lo que aquí se resume. Consulta las notas en [RGCE y anexos (SIDOF)](https://jccontrerasg08-cpu.github.io/wiki-comercio-exterior-mx/catalog/mexico/rgce/) antes de usarlo.
+
 **URL oficial:** https://www.sat.gob.mx/minisitio/NormatividadRMFyRGCE/documentos2026/rgce/anexos/Anexo18delasRGCEpara2026.pdf
 **Publicado:** 14-01-2026 | **DOF:** 14-01-2026
 **Portal de actualizaciones:** https://www.sat.gob.mx/minisitio/NormatividadRMFyRGCE/normatividad_rmf_rgce2026.html

@@ -1,5 +1,7 @@
 # Anexo 29 — Mercancías que NO pueden Destinarse a Determinados Regímenes Aduaneros (RGCE 2026)
 
+> **Pendiente de integrar:** este resumen no incorpora las Resoluciones de Modificaciones 3ª (DOF 23-11-2026) a las RGCE 2026, que modifican lo que aquí se resume. Consulta las notas en [RGCE y anexos (SIDOF)](https://jccontrerasg08-cpu.github.io/wiki-comercio-exterior-mx/catalog/mexico/rgce/) antes de usarlo.
+
 **URL oficial (texto original):** https://www.sat.gob.mx/minisitio/NormatividadRMFyRGCE/documentos2026/rgce/anexos/Anexo29delasRGCEpara2026.pdf
 **1ra Modificación (20-05-2026):** https://www.sat.gob.mx/minisitio/NormatividadRMFyRGCE/documentos2026/rgce/anexos/1ra_modificacionAnexo29delasRGCEpara2026.pdf
 **Compilado con 1ra Modificación:** https://www.sat.gob.mx/minisitio/NormatividadRMFyRGCE/documentos2026/rgce/compiladas/CompiladoAnexo29_1raRMRGCE2026.pdf

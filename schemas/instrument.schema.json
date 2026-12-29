@@ -28,7 +28,8 @@
         "relation": {"enum": ["implements", "regulates", "amends", "repeals", "supersedes", "references", "has_annex", "applies_to", "interpreted_by", "corrected_by"]},
         "target_instrument_id": {"type": "string", "pattern": "^[a-z0-9]+(?:_[a-z0-9]+)*$"},
         "effective_from": {"type": "string", "format": "date"},
-        "effective_to": {"type": ["string", "null"], "format": "date"}
+        "effective_to": {"type": ["string", "null"], "format": "date"},
+        "annexes": {"type": "array", "items": {"type": "integer", "minimum": 1, "maximum": 99}, "uniqueItems": true}
       }
     }
   }

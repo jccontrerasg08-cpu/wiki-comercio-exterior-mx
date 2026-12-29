@@ -1,5 +1,7 @@
 # Anexo 2 — Trámites de Comercio Exterior (RGCE 2026)
 
+> **Pendiente de integrar:** este resumen no incorpora las Resoluciones de Modificaciones 2ª (DOF 22-09-2026) y 4ª (DOF 07-12-2026) a las RGCE 2026, que modifican lo que aquí se resume. Consulta las notas en [RGCE y anexos (SIDOF)](https://jccontrerasg08-cpu.github.io/wiki-comercio-exterior-mx/catalog/mexico/rgce/) antes de usarlo.
+
 **URL oficial:** https://www.sat.gob.mx/minisitio/NormatividadRMFyRGCE/documentos2026/rgce/anexos/Anexo2delasRGCEpara2026.pdf
 **Publicado:** 12-01-2026 | **DOF:** 12-01-2026
 **Versión anticipada modificación:** https://www.sat.gob.mx/minisitio/NormatividadRMFyRGCE/documentos2026/rgce/anticipadas/Anexo2_PrimeraModificacion2aRMRGCEpara2026.pdf (04-06-2026)
