@@ -350,7 +350,9 @@
     {
       "path": "data/corpus/noms-maestro-anexo-241.md",
       "risk_reasons": [
-        "extraction_incomplete"
+        "corpus_not_current",
+        "extraction_incomplete",
+        "source_not_current"
       ],
       "section": "corpus"
     },
@@ -617,6 +619,34 @@
         "source_not_current"
       ],
       "section": "programas"
+    },
+    {
+      "path": "docs/wiki/rrna/anexo-2-2-1.md",
+      "risk_reasons": [
+        "source_not_current"
+      ],
+      "section": "rrna"
+    },
+    {
+      "path": "docs/wiki/rrna/anexo-2-4-1.md",
+      "risk_reasons": [
+        "source_not_current"
+      ],
+      "section": "rrna"
+    },
+    {
+      "path": "docs/wiki/rrna/index.md",
+      "risk_reasons": [
+        "source_not_current"
+      ],
+      "section": "rrna"
+    },
+    {
+      "path": "docs/wiki/rrna/reglas-criterios-se.md",
+      "risk_reasons": [
+        "source_not_current"
+      ],
+      "section": "rrna"
     }
   ],
   "latest_reviewed_at": "2026-08-15",
@@ -646,7 +676,7 @@
     {
       "legally_reviewed_pages": 2,
       "pages_needing_attention": 43,
-      "retrieval_eligible_pages": 1,
+      "retrieval_eligible_pages": 0,
       "section": "corpus",
       "total_pages": 43
     },
@@ -680,8 +710,8 @@
     },
     {
       "legally_reviewed_pages": 4,
-      "pages_needing_attention": 0,
-      "retrieval_eligible_pages": 4,
+      "pages_needing_attention": 4,
+      "retrieval_eligible_pages": 0,
       "section": "rrna",
       "total_pages": 4
     },
@@ -695,9 +725,8 @@
   ],
   "status_counts": {
     "corpus_status": {
-      "current": 1,
       "not_applicable": 38,
-      "partial": 40,
+      "partial": 41,
       "stale": 1
     },
     "extraction_status": {
@@ -710,22 +739,22 @@
       "reviewed": 19
     },
     "source_status": {
-      "current": 41,
-      "partial": 38,
+      "current": 36,
+      "partial": 43,
       "unknown": 1
     }
   },
   "summary": {
     "corpus_pages": 43,
     "distinct_instrument_ids": 20,
-    "distinct_source_ids": 53,
+    "distinct_source_ids": 59,
     "legally_reviewed_pages": 19,
-    "non_current_corpus_pages": 41,
-    "pages_needing_attention": 70,
+    "non_current_corpus_pages": 42,
+    "pages_needing_attention": 74,
     "pages_with_instruments": 70,
     "pages_with_sources": 74,
     "pending_legal_review_pages": 60,
-    "retrieval_eligible_pages": 11,
+    "retrieval_eligible_pages": 6,
     "total_pages": 80,
     "unknown_source_status_pages": 1,
     "wiki_pages": 37

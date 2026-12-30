@@ -443,13 +443,14 @@ pages:
     instrument_ids: [mx_reglas_criterios_se, mx_ley_infraestructura_calidad]
   - <<: *corpus
     path: data/corpus/noms-maestro-anexo-241.md
+    source_status: partial
     title: Documento maestro del Anexo 2.4.1
     topic: rrna
     source_ids: [mx_sidof_reglas_se_2022, mx_sidof_reglas_se_mod_20260529]
     instrument_ids: [mx_reglas_criterios_se]
     current_through: 2026-05-30
     legal_review_status: reviewed
-    corpus_status: current
+    corpus_status: partial
   - <<: *corpus
     path: data/corpus/operacion-comex-base.md
     title: Base operativa de comercio exterior
@@ -506,34 +507,34 @@ pages:
     topic: rrna
     source_ids: [mx_diputados_lce_current, mx_diputados_reg_lce, mx_sidof_reglas_se_2022]
     instrument_ids: [mx_ley_comercio_exterior, mx_reglamento_ley_comercio_exterior, mx_reglas_criterios_se]
-    source_status: current
+    source_status: partial
     legal_review_status: reviewed
     current_through: 2026-08-15
   - <<: *wiki
     path: docs/wiki/rrna/reglas-criterios-se.md
     title: Reglas y criterios de la Secretaria de Economia
     topic: rrna
-    source_ids: [mx_sidof_reglas_se_2022, mx_sidof_reglas_se_mod_20250902, mx_sidof_reglas_se_mod_20260212, mx_sidof_reglas_se_mod_20260402, mx_sidof_reglas_se_mod_20260528, mx_sidof_reglas_se_mod_20260529]
+    source_ids: [mx_sidof_reglas_se_2022, mx_sidof_reglas_se_mod_20250902, mx_sidof_reglas_se_mod_20260212, mx_sidof_reglas_se_mod_20260402, mx_sidof_reglas_se_mod_20260528, mx_sidof_reglas_se_mod_20260529, mx_sidof_reglas_se_mod_20260928, mx_sidof_reglas_se_mod_20261029, mx_sidof_reglas_se_mod_20261030, mx_sidof_reglas_se_mod_20261124, mx_sidof_reglas_se_mod_20261229, mx_sidof_reglas_se_mod_20261230]
     instrument_ids: [mx_reglas_criterios_se]
-    source_status: current
+    source_status: partial
     legal_review_status: reviewed
     current_through: 2026-08-15
   - <<: *wiki
     path: docs/wiki/rrna/anexo-2-2-1.md
     title: Anexo 2.2.1 permisos y avisos
     topic: rrna
-    source_ids: [mx_sidof_reglas_se_2022, mx_sidof_reglas_se_mod_20260528, mx_sidof_reglas_se_mod_20260529]
+    source_ids: [mx_sidof_reglas_se_2022, mx_sidof_reglas_se_mod_20260528, mx_sidof_reglas_se_mod_20260529, mx_sidof_reglas_se_mod_20261029, mx_sidof_reglas_se_mod_20261124]
     instrument_ids: [mx_reglas_criterios_se]
-    source_status: current
+    source_status: partial
     legal_review_status: reviewed
     current_through: 2026-08-15
   - <<: *wiki
     path: docs/wiki/rrna/anexo-2-4-1.md
     title: Anexo 2.4.1 NOM en punto de entrada
     topic: rrna
-    source_ids: [mx_sidof_reglas_se_2022, mx_sidof_reglas_se_mod_20260529, mx_diputados_ley_infraestructura_calidad]
+    source_ids: [mx_sidof_reglas_se_2022, mx_sidof_reglas_se_mod_20260529, mx_sidof_reglas_se_mod_20260928, mx_sidof_reglas_se_mod_20261230, mx_diputados_ley_infraestructura_calidad]
     instrument_ids: [mx_reglas_criterios_se, mx_ley_infraestructura_calidad]
-    source_status: current
+    source_status: partial
     legal_review_status: reviewed
     current_through: 2026-08-15
   - <<: *wiki
