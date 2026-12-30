@@ -26,7 +26,18 @@ Vigente 2026 (anexos 1–30 en SIDOF):
 - [Anexos 21–30, incluye Anexo 22](https://sidof.segob.gob.mx/notas/5778300)
 - [1ª modificación RGCE 2026](https://sidof.segob.gob.mx/notas/5787425)
 - [Anexos 5, 22 y 29 de esa 1ª modificación](https://sidof.segob.gob.mx/notas/5787982)
+- [2ª modificación RGCE 2026 y anexos 1, 2 y 22](https://sidof.segob.gob.mx/notas/5799243) (DOF 22-09-2026)
+- [3ª modificación RGCE 2026 y anexos 1, 18, 21, 22 y 29](https://sidof.segob.gob.mx/notas/5804604) (DOF 23-11-2026)
+- [4ª modificación RGCE 2026 y Anexo 2](https://sidof.segob.gob.mx/notas/5806775) (DOF 07-12-2026)
 - [ANAM](https://anam.gob.mx/)
+
+### Qué cambió para el pedimento después del 15-08-2026
+
+Según el texto de cada resolución en el DOF (no es una interpretación jurídica):
+
+- El Anexo 22 tuvo su 2ª modificación en la 2ª resolución y su 3ª modificación en la 3ª resolución. El resumen local `data/corpus/anexo-22.md` todavía no las incorpora.
+- La 3ª resolución adiciona la regla 3.1.43.: el mecanismo de selección automatizado se activa con el modelo M1.12 "Aviso de Cruce (AVC)" del Anexo 1, solo en las operaciones que la ANAM dé a conocer en su portal (Transitorio Tercero).
+- La 2ª y la 3ª resoluciones reforman el Transitorio Décimo Primero de las RGCE 2026, que fija desde cuándo debe transmitirse la manifestación de valor según el régimen.
 
 Lista 2025 y huecos de iframe: `docs/catalog/mexico/rgce.md`. Catálogo: `docs/catalog/catalog.md`. Resumen operativo Anexo 22 (no sustituye al DOF): `data/corpus/anexo-22.md`.
 

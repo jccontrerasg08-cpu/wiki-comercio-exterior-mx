@@ -5,7 +5,7 @@ description: Línea de tiempo de reformas y publicaciones 2026 con fecha efectiv
 
 # Cambios relevantes de comercio exterior en 2026
 
-**Revisado hasta:** 15-08-2026.
+**Revisado hasta:** 15-08-2026. Las filas de RGCE posteriores se cotejaron con el DOF el 29-12-2026 y siguen pendientes de revisión jurídica; otras publicaciones posteriores al 15-08-2026 aún no están en esta línea de tiempo.
 
 Esta línea de tiempo separa **fecha de publicación** y **entrada en vigor** cuando el transitorio permite hacerlo. No sustituye la lectura completa del decreto, resolución, acuerdo o sus anexos.
 
@@ -19,6 +19,9 @@ Esta línea de tiempo separa **fecha de publicación** y **entrada en vigor** cu
 | **1 de mayo** | 2-may-2026 | Reforma a la Ley de Comercio Exterior | artículo 15 y restricciones vinculadas a determinadas exportaciones agropecuarias |
 | **4 de mayo** | 5-may-2026 | Decreto de **Ventanilla Única** de Trámites de Comercio Exterior | medio único de gestión de trámites, Expediente Único, administración ATDT y transición tecnológica desde VUCEM |
 | **14 de mayo** | según transitorios | Primera Resolución de Modificaciones a RGCE 2026 | reglas modificadas y relación con anexos posteriores |
+| **22 de septiembre** | 23-sep-2026 | Segunda Resolución de Modificaciones a RGCE 2026 | reglas, Transitorio Décimo Primero (manifestación de valor) y modificaciones a los anexos 1, 2 y 22 |
+| **23 de noviembre** | 24-nov-2026, con excepciones | Tercera Resolución de Modificaciones a RGCE 2026 | reglas, nueva regla 3.1.43. (aviso de cruce), Transitorio Décimo Primero y modificaciones a los anexos 1, 18, 21, 22 y 29 |
+| **7 de diciembre** | 8-dic-2026 | Cuarta Resolución de Modificaciones a RGCE 2026 | da a conocer la Segunda Modificación al Anexo 2 |
 | **20 de mayo** | según cada publicación | Modificaciones a Anexos 5, 22 y 29 | criterios, instructivo de pedimento y mercancías/regímenes del Anexo 29 |
 | **28 y 29 de mayo** | según cada instrumento | Modificaciones a Reglas y criterios de la Secretaría de Economía | permisos, avisos, NOM y anexos de RRNA |
 
@@ -58,6 +61,10 @@ SAT identifica como publicación formal la **Primera Resolución de Modificacion
 
 El mismo portal publica versiones anticipadas de una segunda modificación. Una versión anticipada puede ser relevante para seguimiento, pero esta wiki no la trata automáticamente como si fuera la publicación definitiva del DOF.
 
+## 22 de septiembre, 23 de noviembre y 7 de diciembre: más modificaciones a RGCE
+
+La segunda modificación sí se publicó en el DOF el **22 de septiembre de 2026**, y después la tercera (**23 de noviembre**) y la cuarta (**7 de diciembre**). Las tres entran en vigor al día siguiente de su publicación, salvo las excepciones de sus transitorios. La tercera deja algunas reglas sujetas a que la ANAM habilite sus sistemas o dé a conocer las operaciones. La cuarta solo da a conocer la Segunda Modificación al Anexo 2: la resolución y la modificación al anexo son objetos distintos. El detalle de anexos y excepciones está en [RGCE y anexos (SIDOF)](../../catalog/mexico/rgce.md).
+
 ## Reglas de la Secretaría de Economía
 
 Las Reglas y criterios de carácter general en materia de comercio exterior de la Secretaría de Economía registran modificaciones durante 2026, incluidas publicaciones del **12 de febrero, 2 de abril, 28 de mayo y 29 de mayo**. Las páginas de [RRNA](../rrna/index.md), [Anexo 2.2.1](../rrna/anexo-2-2-1.md) y [Anexo 2.4.1](../rrna/anexo-2-4-1.md) mantienen la trazabilidad de ese frente.
@@ -69,6 +76,9 @@ Las Reglas y criterios de carácter general en materia de comercio exterior de l
 - [SNICE, modificaciones LIGIE 2026](https://www.snice.gob.mx/cs/avi/snice/ligie.info22.mod26.html)
 - [Decreto Ventanilla Única, 4-may-2026](https://sidof.segob.gob.mx/notas/5786598)
 - [RGCE 2026, SIDOF](https://sidof.segob.gob.mx/notas/5777199)
+- [2ª modificación RGCE 2026, SIDOF](https://sidof.segob.gob.mx/notas/5799243)
+- [3ª modificación RGCE 2026, SIDOF](https://sidof.segob.gob.mx/notas/5804604)
+- [4ª modificación RGCE 2026, SIDOF](https://sidof.segob.gob.mx/notas/5806775)
 - [SAT, Normatividad RGCE 2026](https://www.sat.gob.mx/minisitio/NormatividadRMFyRGCE/normatividad_rmf_rgce2026.html)
 
 > Una fecha de publicación no siempre coincide con la fecha en que cada obligación comienza a surtir efectos. Para aplicar un cambio, revisa sus transitorios y la operación concreta.

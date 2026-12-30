@@ -14,6 +14,7 @@
     "topic": {"type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"},
     "effective_from": {"type": ["string", "null"], "format": "date"},
     "current_through": {"type": ["string", "null"], "format": "date"},
+    "annex": {"type": "integer", "minimum": 1, "maximum": 99},
     "reviewed_at": {"type": "string", "format": "date"},
     "source_status": {"enum": ["current", "stale", "superseded", "partial", "pending_review", "withdrawn", "unknown"]},
     "extraction_status": {"enum": ["complete", "partial", "not_applicable", "unknown"]},

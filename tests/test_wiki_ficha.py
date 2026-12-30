@@ -64,3 +64,16 @@ class FichaTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class EndedInstrumentTests(unittest.TestCase):
+    def test_ficha_warns_once_an_instrument_is_no_longer_in_force(self):
+        meta = {**META, "instrument_ids": ["mx_rgce_2026"]}
+        names = {"mx_rgce_2026": "Reglas Generales de Comercio Exterior para 2026"}
+        ended = {"mx_rgce_2026": date(2026, 12, 31)}
+        before = wiki_ficha.build_ficha(meta, names, {}, date(2026, 12, 31), ended)
+        after = wiki_ficha.build_ficha(meta, names, {}, date(2027, 1, 1), ended)
+        self.assertNotIn("Ya no vigente", before)
+        self.assertIn("Ya no vigente:** Reglas Generales de Comercio Exterior para 2026 (vigente hasta 31-12-2026)", after)
+        self.assertTrue(after.startswith('!!! warning "Ficha · cita un instrumento que ya no está vigente"'))
+

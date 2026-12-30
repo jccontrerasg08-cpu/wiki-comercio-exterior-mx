@@ -66,6 +66,17 @@ def _known_ids(root: Path) -> tuple[set[str], dict[str, dict[str, object]]]:
     return source_ids, instruments
 
 
+def _event_touches_page(event: dict[str, Any], annex: Any) -> bool:
+    """A page that digests one annex only falls behind events that change that annex.
+
+    Events without an ``annexes`` list are treated as touching every page, so unknown
+    coverage stays conservative.
+    """
+    if annex is None or "annexes" not in event:
+        return True
+    return annex in event["annexes"]
+
+
 def validate_page_metadata(root: Path) -> list[PageFinding]:
     """Validate sidecar shape, inventory coverage, references, and status dates."""
 
@@ -126,10 +137,12 @@ def validate_page_metadata(root: Path) -> list[PageFinding]:
                         str(event.get("effective_from"))
                         for event in instrument.get("events", [])
                         if isinstance(event, dict) and event.get("effective_from")
+                        and _event_touches_page(event, page.get("annex"))
                     ),
                     default=str(instrument.get("effective_from", "")),
                 )
-                if page.get("corpus_status") == "current" and latest > current_through:
+                claims_current = page.get("corpus_status") == "current" or page.get("source_status") == "current"
+                if claims_current and latest > current_through:
                     findings.append(
                         PageFinding(
                             "PAGE_BEHIND_INSTRUMENT",

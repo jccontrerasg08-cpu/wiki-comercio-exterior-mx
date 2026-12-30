@@ -12,22 +12,22 @@
 | Páginas gobernadas | 80 |
 | Wiki | 37 |
 | Corpus de apoyo | 43 |
-| Elegibles por estado para recuperación vigente | 17 (21.2%) |
+| Elegibles por estado para recuperación vigente | 11 (13.8%) |
 | Con fuente referenciada | 74 (92.5%) |
 | Con instrumento referenciado | 70 (87.5%) |
-| Revisión jurídica `reviewed` | 20 (25.0%) |
-| Requieren atención | 65 |
-| Fuentes distintas referenciadas | 50 |
+| Revisión jurídica `reviewed` | 19 (23.8%) |
+| Requieren atención | 70 |
+| Fuentes distintas referenciadas | 53 |
 | Instrumentos distintos referenciados | 20 |
 
 ## Cobertura por sección
 
 | Sección | Total | Elegibles | Reviewed | Atención |
 |---|---:|---:|---:|---:|
-| `aduana` | 12 | 7 | 8 | 5 |
+| `aduana` | 12 | 2 | 7 | 10 |
 | `clasificacion` | 3 | 0 | 0 | 3 |
 | `contribuciones` | 4 | 1 | 1 | 3 |
-| `corpus` | 43 | 2 | 2 | 43 |
+| `corpus` | 43 | 1 | 2 | 43 |
 | `exportacion` | 1 | 0 | 1 | 1 |
 | `fundamentos` | 2 | 1 | 1 | 1 |
 | `logistica` | 3 | 0 | 0 | 3 |
@@ -41,8 +41,8 @@
 
 | Estado | Páginas |
 |---|---:|
-| `current` | 57 |
-| `partial` | 22 |
+| `current` | 41 |
+| `partial` | 38 |
 | `unknown` | 1 |
 
 ### `extraction_status`
@@ -57,16 +57,16 @@
 | Estado | Páginas |
 |---|---:|
 | `not_applicable` | 1 |
-| `pending_review` | 59 |
-| `reviewed` | 20 |
+| `pending_review` | 60 |
+| `reviewed` | 19 |
 
 ### `corpus_status`
 
 | Estado | Páginas |
 |---|---:|
-| `current` | 2 |
+| `current` | 1 |
 | `not_applicable` | 38 |
-| `partial` | 39 |
+| `partial` | 40 |
 | `stale` | 1 |
 
 ## Cola de atención
@@ -75,8 +75,8 @@ Estas señales describen estado editorial/provenance. No equivalen por sí misma
 
 | Página | Sección | Señales |
 |---|---|---|
-| `data/corpus/anexo-01-formatos-modelos.md` | `corpus` | `corpus_not_current`, `extraction_incomplete`, `pending_legal_review` |
-| `data/corpus/anexo-02-tramites.md` | `corpus` | `corpus_not_current`, `extraction_incomplete`, `pending_legal_review` |
+| `data/corpus/anexo-01-formatos-modelos.md` | `corpus` | `corpus_not_current`, `extraction_incomplete`, `pending_legal_review`, `source_not_current` |
+| `data/corpus/anexo-02-tramites.md` | `corpus` | `corpus_not_current`, `extraction_incomplete`, `pending_legal_review`, `source_not_current` |
 | `data/corpus/anexo-03-aduanas-pita.md` | `corpus` | `corpus_not_current`, `extraction_incomplete`, `pending_legal_review` |
 | `data/corpus/anexo-04-horarios-aduanas.md` | `corpus` | `corpus_not_current`, `extraction_incomplete`, `pending_legal_review` |
 | `data/corpus/anexo-05-criterios-practicas-indebidas.md` | `corpus` | `corpus_not_current`, `extraction_incomplete`, `pending_legal_review` |
@@ -92,37 +92,42 @@ Estas señales describen estado editorial/provenance. No equivalen por sí misma
 | `data/corpus/anexo-15-distancias-plazos-transito.md` | `corpus` | `corpus_not_current`, `extraction_incomplete`, `pending_legal_review` |
 | `data/corpus/anexo-16-aduanas-transito-norte-sur.md` | `corpus` | `corpus_not_current`, `extraction_incomplete`, `pending_legal_review` |
 | `data/corpus/anexo-17-sin-transito-internacional.md` | `corpus` | `corpus_not_current`, `extraction_incomplete`, `pending_legal_review` |
-| `data/corpus/anexo-18-sin-deposito-fiscal.md` | `corpus` | `corpus_not_current`, `extraction_incomplete`, `pending_legal_review` |
+| `data/corpus/anexo-18-sin-deposito-fiscal.md` | `corpus` | `corpus_not_current`, `extraction_incomplete`, `pending_legal_review`, `source_not_current` |
 | `data/corpus/anexo-19-datos-inexactos-multa-184.md` | `corpus` | `corpus_not_current`, `extraction_incomplete`, `pending_legal_review` |
 | `data/corpus/anexo-20-marcas-nominativas.md` | `corpus` | `corpus_not_current`, `extraction_incomplete`, `pending_legal_review` |
-| `data/corpus/anexo-21-aduanas-exclusivas.md` | `corpus` | `corpus_not_current`, `extraction_incomplete`, `pending_legal_review` |
-| `data/corpus/anexo-22.md` | `corpus` | `corpus_not_current`, `extraction_incomplete`, `pending_legal_review` |
+| `data/corpus/anexo-21-aduanas-exclusivas.md` | `corpus` | `corpus_not_current`, `extraction_incomplete`, `pending_legal_review`, `source_not_current` |
+| `data/corpus/anexo-22.md` | `corpus` | `corpus_not_current`, `extraction_incomplete`, `pending_legal_review`, `source_not_current` |
 | `data/corpus/anexo-23-mercancias-peligrosas-muestreo.md` | `corpus` | `corpus_not_current`, `extraction_incomplete`, `pending_legal_review` |
 | `data/corpus/anexo-24-control-inventarios-immex.md` | `corpus` | `corpus_not_current`, `extraction_incomplete`, `pending_legal_review` |
 | `data/corpus/anexo-25-puntos-revision-franja.md` | `corpus` | `corpus_not_current`, `extraction_incomplete`, `pending_legal_review` |
 | `data/corpus/anexo-26-noms-informacion-comercial.md` | `corpus` | `corpus_not_current`, `extraction_incomplete`, `pending_legal_review` |
 | `data/corpus/anexo-27-fracciones-sin-iva.md` | `corpus` | `corpus_not_current`, `extraction_incomplete`, `pending_legal_review` |
 | `data/corpus/anexo-28-mercancias-certificacion-iva-ieps.md` | `corpus` | `corpus_not_current`, `extraction_incomplete`, `pending_legal_review` |
-| `data/corpus/anexo-29-regimenes-prohibidos.md` | `corpus` | `corpus_not_current`, `extraction_incomplete`, `pending_legal_review` |
+| `data/corpus/anexo-29-regimenes-prohibidos.md` | `corpus` | `corpus_not_current`, `extraction_incomplete`, `pending_legal_review`, `source_not_current` |
 | `data/corpus/anexo-30-scccyg.md` | `corpus` | `corpus_not_current`, `extraction_incomplete`, `pending_legal_review` |
-| `data/corpus/anexos-formatos-tramites.md` | `corpus` | `corpus_not_current`, `extraction_incomplete`, `pending_legal_review` |
-| `data/corpus/anexos-riesgo-logistica.md` | `corpus` | `corpus_not_current`, `extraction_incomplete`, `pending_legal_review` |
+| `data/corpus/anexos-formatos-tramites.md` | `corpus` | `corpus_not_current`, `extraction_incomplete`, `pending_legal_review`, `source_not_current` |
+| `data/corpus/anexos-riesgo-logistica.md` | `corpus` | `corpus_not_current`, `extraction_incomplete`, `pending_legal_review`, `source_not_current` |
 | `data/corpus/casos-tipo-comex.md` | `corpus` | `corpus_not_current`, `extraction_incomplete`, `missing_instrument_reference`, `missing_source_reference`, `pending_legal_review` |
-| `data/corpus/criterios-anam-sat.md` | `corpus` | `corpus_not_current`, `extraction_incomplete`, `pending_legal_review` |
+| `data/corpus/criterios-anam-sat.md` | `corpus` | `corpus_not_current`, `extraction_incomplete`, `pending_legal_review`, `source_not_current` |
 | `data/corpus/fuentes-oficiales-comex-mx.md` | `corpus` | `corpus_not_current`, `extraction_incomplete`, `missing_instrument_reference`, `missing_source_reference`, `pending_legal_review` |
 | `data/corpus/ley-aduanera.md` | `corpus` | `corpus_not_current`, `extraction_incomplete`, `pending_legal_review` |
-| `data/corpus/noms-comercio-exterior.md` | `corpus` | `corpus_not_current`, `extraction_incomplete`, `pending_legal_review` |
+| `data/corpus/noms-comercio-exterior.md` | `corpus` | `corpus_not_current`, `extraction_incomplete`, `pending_legal_review`, `source_not_current` |
 | `data/corpus/noms-maestro-anexo-241.md` | `corpus` | `extraction_incomplete` |
 | `data/corpus/operacion-comex-base.md` | `corpus` | `corpus_not_current`, `extraction_incomplete`, `missing_instrument_reference`, `missing_source_reference`, `pending_legal_review` |
 | `data/corpus/reglamento-ley-aduanera.md` | `corpus` | `corpus_not_current`, `extraction_incomplete`, `pending_legal_review` |
 | `data/corpus/requisitos-pais-ejemplo.csv` | `corpus` | `missing_source_reference`, `source_not_current` |
-| `data/corpus/rgce-2026.md` | `corpus` | `extraction_incomplete` |
+| `data/corpus/rgce-2026.md` | `corpus` | `corpus_not_current`, `extraction_incomplete`, `source_not_current` |
 | `data/corpus/tigie-nico-notas.md` | `corpus` | `corpus_not_current`, `extraction_incomplete`, `pending_legal_review` |
 | `docs/wiki/aduana/anam.md` | `aduana` | `pending_legal_review`, `source_not_current` |
+| `docs/wiki/aduana/cambios-2026.md` | `aduana` | `pending_legal_review`, `source_not_current` |
 | `docs/wiki/aduana/documentos.md` | `aduana` | `pending_legal_review`, `source_not_current` |
 | `docs/wiki/aduana/faq-anam.md` | `aduana` | `pending_legal_review`, `source_not_current` |
+| `docs/wiki/aduana/infracciones-pama.md` | `aduana` | `source_not_current` |
+| `docs/wiki/aduana/manifestacion-valor.md` | `aduana` | `source_not_current` |
 | `docs/wiki/aduana/pedimento-rgce.md` | `aduana` | `pending_legal_review`, `source_not_current` |
+| `docs/wiki/aduana/proceso-despacho.md` | `aduana` | `source_not_current` |
 | `docs/wiki/aduana/recaudacion-anam.md` | `aduana` | `extraction_incomplete`, `missing_instrument_reference`, `source_not_current` |
+| `docs/wiki/aduana/regimenes-aduaneros.md` | `aduana` | `source_not_current` |
 | `docs/wiki/clasificacion/rrna.md` | `clasificacion` | `pending_legal_review`, `source_not_current` |
 | `docs/wiki/clasificacion/sistema-armonizado.md` | `clasificacion` | `missing_instrument_reference`, `pending_legal_review`, `source_not_current` |
 | `docs/wiki/clasificacion/tigie-nico.md` | `clasificacion` | `pending_legal_review`, `source_not_current` |
