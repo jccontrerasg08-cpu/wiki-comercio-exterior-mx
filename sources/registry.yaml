@@ -653,6 +653,96 @@ sources:
     cadence_days: 365
     probe: *probe_html
 
+  - id: mx_sidof_reglas_se_mod_20260928
+    jurisdiction: MEX
+    title: Modificacion a Reglas y criterios SE de 28 de septiembre de 2026
+    url: https://sidof.segob.gob.mx/notas/5799697
+    note_id: "5799697"
+    authority: DOF / SIDOF
+    evidence_class: primary_legal
+    instrument_id: mx_reglas_criterios_se
+    publication_date: 2026-09-28
+    allowed_hosts: [sidof.segob.gob.mx, www.dof.gob.mx, dof.gob.mx]
+    media_types: [text/html, application/pdf]
+    harvest: true
+    cadence_days: 365
+    probe: *probe_html
+
+  - id: mx_sidof_reglas_se_mod_20261029
+    jurisdiction: MEX
+    title: Modificacion a Reglas y criterios SE de 29 de octubre de 2026
+    url: https://sidof.segob.gob.mx/notas/5802465
+    note_id: "5802465"
+    authority: DOF / SIDOF
+    evidence_class: primary_legal
+    instrument_id: mx_reglas_criterios_se
+    publication_date: 2026-10-29
+    allowed_hosts: [sidof.segob.gob.mx, www.dof.gob.mx, dof.gob.mx]
+    media_types: [text/html, application/pdf]
+    harvest: true
+    cadence_days: 365
+    probe: *probe_html
+
+  - id: mx_sidof_reglas_se_mod_20261030
+    jurisdiction: MEX
+    title: Modificacion a Reglas y criterios SE de 30 de octubre de 2026
+    url: https://sidof.segob.gob.mx/notas/5802604
+    note_id: "5802604"
+    authority: DOF / SIDOF
+    evidence_class: primary_legal
+    instrument_id: mx_reglas_criterios_se
+    publication_date: 2026-10-30
+    allowed_hosts: [sidof.segob.gob.mx, www.dof.gob.mx, dof.gob.mx]
+    media_types: [text/html, application/pdf]
+    harvest: true
+    cadence_days: 365
+    probe: *probe_html
+
+  - id: mx_sidof_reglas_se_mod_20261124
+    jurisdiction: MEX
+    title: Modificacion a Reglas y criterios SE de 24 de noviembre de 2026
+    url: https://sidof.segob.gob.mx/notas/5804790
+    note_id: "5804790"
+    authority: DOF / SIDOF
+    evidence_class: primary_legal
+    instrument_id: mx_reglas_criterios_se
+    publication_date: 2026-11-24
+    allowed_hosts: [sidof.segob.gob.mx, www.dof.gob.mx, dof.gob.mx]
+    media_types: [text/html, application/pdf]
+    harvest: true
+    cadence_days: 365
+    probe: *probe_html
+
+  - id: mx_sidof_reglas_se_mod_20261229
+    jurisdiction: MEX
+    title: Modificacion a Reglas y criterios SE de 29 de diciembre de 2026
+    url: https://sidof.segob.gob.mx/notas/5809159
+    note_id: "5809159"
+    authority: DOF / SIDOF
+    evidence_class: primary_legal
+    instrument_id: mx_reglas_criterios_se
+    publication_date: 2026-12-29
+    allowed_hosts: [sidof.segob.gob.mx, www.dof.gob.mx, dof.gob.mx]
+    media_types: [text/html, application/pdf]
+    harvest: true
+    cadence_days: 365
+    probe: *probe_html
+
+  - id: mx_sidof_reglas_se_mod_20261230
+    jurisdiction: MEX
+    title: Modificacion a Reglas y criterios SE de 30 de diciembre de 2026
+    url: https://sidof.segob.gob.mx/notas/5809925
+    note_id: "5809925"
+    authority: DOF / SIDOF
+    evidence_class: primary_legal
+    instrument_id: mx_reglas_criterios_se
+    publication_date: 2026-12-30
+    allowed_hosts: [sidof.segob.gob.mx, www.dof.gob.mx, dof.gob.mx]
+    media_types: [text/html, application/pdf]
+    harvest: true
+    cadence_days: 365
+    probe: *probe_html
+
   - id: mx_snice_biblioteca_juridica
     jurisdiction: MEX
     title: Biblioteca juridica de comercio exterior

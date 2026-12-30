@@ -12,12 +12,12 @@
 | Páginas gobernadas | 80 |
 | Wiki | 37 |
 | Corpus de apoyo | 43 |
-| Elegibles por estado para recuperación vigente | 11 (13.8%) |
+| Elegibles por estado para recuperación vigente | 6 (7.5%) |
 | Con fuente referenciada | 74 (92.5%) |
 | Con instrumento referenciado | 70 (87.5%) |
 | Revisión jurídica `reviewed` | 19 (23.8%) |
-| Requieren atención | 70 |
-| Fuentes distintas referenciadas | 53 |
+| Requieren atención | 74 |
+| Fuentes distintas referenciadas | 59 |
 | Instrumentos distintos referenciados | 20 |
 
 ## Cobertura por sección
@@ -27,12 +27,12 @@
 | `aduana` | 12 | 2 | 7 | 10 |
 | `clasificacion` | 3 | 0 | 0 | 3 |
 | `contribuciones` | 4 | 1 | 1 | 3 |
-| `corpus` | 43 | 1 | 2 | 43 |
+| `corpus` | 43 | 0 | 2 | 43 |
 | `exportacion` | 1 | 0 | 1 | 1 |
 | `fundamentos` | 2 | 1 | 1 | 1 |
 | `logistica` | 3 | 0 | 0 | 3 |
 | `programas` | 7 | 2 | 3 | 5 |
-| `rrna` | 4 | 4 | 4 | 0 |
+| `rrna` | 4 | 0 | 4 | 4 |
 | `wiki` | 1 | 0 | 0 | 1 |
 
 ## Estados
@@ -41,8 +41,8 @@
 
 | Estado | Páginas |
 |---|---:|
-| `current` | 41 |
-| `partial` | 38 |
+| `current` | 36 |
+| `partial` | 43 |
 | `unknown` | 1 |
 
 ### `extraction_status`
@@ -64,9 +64,8 @@
 
 | Estado | Páginas |
 |---|---:|
-| `current` | 1 |
 | `not_applicable` | 38 |
-| `partial` | 40 |
+| `partial` | 41 |
 | `stale` | 1 |
 
 ## Cola de atención
@@ -112,7 +111,7 @@ Estas señales describen estado editorial/provenance. No equivalen por sí misma
 | `data/corpus/fuentes-oficiales-comex-mx.md` | `corpus` | `corpus_not_current`, `extraction_incomplete`, `missing_instrument_reference`, `missing_source_reference`, `pending_legal_review` |
 | `data/corpus/ley-aduanera.md` | `corpus` | `corpus_not_current`, `extraction_incomplete`, `pending_legal_review` |
 | `data/corpus/noms-comercio-exterior.md` | `corpus` | `corpus_not_current`, `extraction_incomplete`, `pending_legal_review`, `source_not_current` |
-| `data/corpus/noms-maestro-anexo-241.md` | `corpus` | `extraction_incomplete` |
+| `data/corpus/noms-maestro-anexo-241.md` | `corpus` | `corpus_not_current`, `extraction_incomplete`, `source_not_current` |
 | `data/corpus/operacion-comex-base.md` | `corpus` | `corpus_not_current`, `extraction_incomplete`, `missing_instrument_reference`, `missing_source_reference`, `pending_legal_review` |
 | `data/corpus/reglamento-ley-aduanera.md` | `corpus` | `corpus_not_current`, `extraction_incomplete`, `pending_legal_review` |
 | `data/corpus/requisitos-pais-ejemplo.csv` | `corpus` | `missing_source_reference`, `source_not_current` |
@@ -145,6 +144,10 @@ Estas señales describen estado editorial/provenance. No equivalen por sí misma
 | `docs/wiki/programas/prosec.md` | `programas` | `pending_legal_review`, `source_not_current` |
 | `docs/wiki/programas/reglas-de-origen.md` | `programas` | `pending_legal_review`, `source_not_current` |
 | `docs/wiki/programas/tlc-tmec.md` | `programas` | `pending_legal_review`, `source_not_current` |
+| `docs/wiki/rrna/anexo-2-2-1.md` | `rrna` | `source_not_current` |
+| `docs/wiki/rrna/anexo-2-4-1.md` | `rrna` | `source_not_current` |
+| `docs/wiki/rrna/index.md` | `rrna` | `source_not_current` |
+| `docs/wiki/rrna/reglas-criterios-se.md` | `rrna` | `source_not_current` |
 
 ## Cómo se calcula
 

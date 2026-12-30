@@ -259,7 +259,7 @@ instruments:
     publication_date: 2022-05-09
     effective_from: 2022-05-10
     effective_to: null
-    current_through: 2026-08-15
+    current_through: 2026-12-31
     consolidated_source_id: mx_sidof_reglas_se_2022
     events:
       - source_id: mx_sidof_reglas_se_mod_20250902
@@ -277,6 +277,21 @@ instruments:
       - source_id: mx_sidof_reglas_se_mod_20260529
         relation: amends
         effective_from: 2026-05-30
+      - source_id: mx_sidof_reglas_se_mod_20260928
+        relation: amends
+        effective_from: 2026-09-29
+      - source_id: mx_sidof_reglas_se_mod_20261029
+        relation: amends
+        effective_from: 2026-10-30
+      - source_id: mx_sidof_reglas_se_mod_20261030
+        relation: amends
+        effective_from: 2026-10-31
+      - source_id: mx_sidof_reglas_se_mod_20261124
+        relation: amends
+        effective_from: 2026-11-25
+      - source_id: mx_sidof_reglas_se_mod_20261230
+        relation: amends
+        effective_from: 2026-12-31
 
   - id: mx_programa_immex
     jurisdiction: MEX
