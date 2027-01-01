@@ -58,13 +58,15 @@ CONTRIBUCIONES EN IMPORTACIÓN DEFINITIVA:
    → Regla general (fr. I): 8 al millar sobre el valor en aduana. La ley no
      distingue por tipo de tráfico (marítimo, aéreo o terrestre).
    → Si el 8 al millar da menos que la cuota de la fr. III, se paga esa
-     cuota: $461.61 en 2026 ($462 con ajuste).
-   → Cuotas fijas por operación en 2026, por ejemplo: exportación (fr. V)
-     $462.86; mercancías exentas o temporales para retornar en el mismo
-     estado (fr. IV) $461.61.
-   (Fuente: texto vigente de la LFD, última reforma DOF 13-11-2026, y Anexo 4
-   de la RMF para 2026, DOF 28-12-2025. Las cuotas se actualizan cada 1 de
-   enero: revisar el Anexo 4 del año que corresponda.)
+     cuota: $479.47 desde el 1 de enero de 2027 ($479 con ajuste). En 2026
+     fue $461.61.
+   → Cuotas fijas por operación en 2027, por ejemplo: exportación (fr. V)
+     $480.77; mercancías exentas o temporales para retornar en el mismo
+     estado (fr. IV) $479.47.
+   (Fuente: texto vigente de la LFD, última reforma DOF 13-11-2026; Anexo 4
+   de la RMF para 2027, DOF 29-12-2026, y Anexo 4 de la RMF para 2026, DOF
+   28-12-2025. Las cuotas se actualizan cada 1 de enero: revisar el Anexo 4
+   del año que corresponda.)
 
 4. IEPS (si aplica por tipo de producto: bebidas alcohólicas, tabacos,
    combustibles, bebidas saborizadas, alimentos con alto contenido calórico)
