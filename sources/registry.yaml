@@ -284,7 +284,9 @@ sources:
     media_types: [text/html, application/pdf]
     harvest: true
     cadence_days: 365
-    probe: *probe_html
+    probe:
+      <<: *probe_html
+      timeout_seconds: 60
 
   - id: mx_sidof_rgce_2025_anexo_2
     jurisdiction: MEX
@@ -299,7 +301,9 @@ sources:
     media_types: [text/html, application/pdf]
     harvest: true
     cadence_days: 365
-    probe: *probe_html
+    probe:
+      <<: *probe_html
+      timeout_seconds: 60
 
   - id: mx_sidof_rgce_2025_anexo_1
     jurisdiction: MEX
@@ -314,7 +318,9 @@ sources:
     media_types: [text/html, application/pdf]
     harvest: true
     cadence_days: 365
-    probe: *probe_html
+    probe:
+      <<: *probe_html
+      timeout_seconds: 60
 
   - id: mx_sidof_rgce_2025_mod1
     jurisdiction: MEX
@@ -484,7 +490,9 @@ sources:
     media_types: [text/html, application/pdf]
     harvest: true
     cadence_days: 365
-    probe: *probe_html
+    probe:
+      <<: *probe_html
+      timeout_seconds: 60
 
   - id: mx_sidof_rgce_2026_anexo_2
     jurisdiction: MEX
@@ -499,7 +507,9 @@ sources:
     media_types: [text/html, application/pdf]
     harvest: true
     cadence_days: 365
-    probe: *probe_html
+    probe:
+      <<: *probe_html
+      timeout_seconds: 60
 
   - id: mx_sidof_rgce_2026_anexos_3_20
     jurisdiction: MEX
@@ -514,7 +524,9 @@ sources:
     media_types: [text/html, application/pdf]
     harvest: true
     cadence_days: 365
-    probe: *probe_html
+    probe:
+      <<: *probe_html
+      timeout_seconds: 60
 
   - id: mx_sidof_rgce_2026_anexos_21_30
     jurisdiction: MEX
@@ -529,7 +541,9 @@ sources:
     media_types: [text/html, application/pdf]
     harvest: true
     cadence_days: 365
-    probe: *probe_html
+    probe:
+      <<: *probe_html
+      timeout_seconds: 60
 
   - id: mx_sidof_rgce_2026_mod1
     jurisdiction: MEX
@@ -559,7 +573,9 @@ sources:
     media_types: [text/html, application/pdf]
     harvest: true
     cadence_days: 365
-    probe: *probe_html
+    probe:
+      <<: *probe_html
+      timeout_seconds: 60
 
   # Reglas y criterios de la Secretaria de Economia. The event list is
   # intentionally explicit so temporal retrieval does not collapse editions.

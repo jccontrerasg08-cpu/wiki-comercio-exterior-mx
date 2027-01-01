@@ -106,6 +106,9 @@ def probe_source(
             return ProbeResult(source_id, "redirect_host_rejected", final_url=url, detail=f"host {parsed.hostname!r} is not allowlisted")
         return None
 
+    # A note that carries whole annexes (Anexo 22 alone is thousands of pages) can take SIDOF
+    # longer than the default to start answering; its registry entry may allow up to 120 s.
+    timeout_seconds = min(int(source.get("probe", {}).get("timeout_seconds", policy.timeout_seconds)), 120)
     current_url = str(source["url"])
     try:
         for redirect_count in range(policy.max_redirects + 1):
@@ -115,7 +118,7 @@ def probe_source(
             response = transport.get(
                 current_url,
                 headers={"User-Agent": "wiki-comercio-exterior-mx-source-health/1.0"},
-                timeout=policy.timeout_seconds,
+                timeout=timeout_seconds,
                 allow_redirects=False,
                 stream=True,
             )
