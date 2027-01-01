@@ -71,7 +71,7 @@ pages:
     path: docs/wiki/aduana/pedimento-rgce.md
     title: Pedimento y RGCE
     topic: aduana
-    source_ids: [mx_sidof_rgce_2026, mx_sidof_rgce_2026_anexos_21_30]
+    source_ids: [mx_sidof_rgce_2026, mx_sidof_rgce_2026_anexos_21_30, mx_sidof_rgce_2026_mod1, mx_sidof_rgce_2026_mod1_anexos, mx_sidof_rgce_2026_mod2, mx_sidof_rgce_2026_mod3, mx_sidof_rgce_2026_mod4]
     instrument_ids: [mx_rgce_2026]
   - <<: *wiki
     path: docs/wiki/clasificacion/rrna.md
@@ -140,6 +140,7 @@ pages:
     legal_review_status: reviewed
   - <<: *wiki
     path: docs/wiki/programas/anexo-24-control-inventarios.md
+    annex: 24
     title: Anexo 24 - control de inventarios
     topic: programas
     source_ids: [mx_sidof_rgce_2026_anexos_21_30]
@@ -150,6 +151,7 @@ pages:
     legal_review_status: reviewed
   - <<: *wiki
     path: docs/wiki/programas/anexo-30-scccyg.md
+    annex: 30
     title: Anexo 30 - SCCCyG
     topic: programas
     source_ids: [mx_sidof_rgce_2026_anexos_21_30]
@@ -179,192 +181,230 @@ pages:
 
   - <<: *corpus
     path: data/corpus/anexo-01-formatos-modelos.md
+    source_status: partial
+    annex: 1
     title: Anexo 1 formatos y modelos
     topic: rgce-anexos
     source_ids: [mx_sidof_rgce_2026_anexo_1]
     instrument_ids: [mx_rgce_2026]
   - <<: *corpus
     path: data/corpus/anexo-02-tramites.md
+    source_status: partial
+    annex: 2
     title: Anexo 2 tramites
     topic: rgce-anexos
     source_ids: [mx_sidof_rgce_2026_anexo_2]
     instrument_ids: [mx_rgce_2026]
   - <<: *corpus
     path: data/corpus/anexo-03-aduanas-pita.md
+    annex: 3
     title: Anexo 3 aduanas PITA
     topic: rgce-anexos
     source_ids: [mx_sidof_rgce_2026_anexos_3_20]
     instrument_ids: [mx_rgce_2026]
   - <<: *corpus
     path: data/corpus/anexo-04-horarios-aduanas.md
+    annex: 4
     title: Anexo 4 horarios de aduanas
     topic: rgce-anexos
     source_ids: [mx_sidof_rgce_2026_anexos_3_20]
     instrument_ids: [mx_rgce_2026]
   - <<: *corpus
     path: data/corpus/anexo-05-criterios-practicas-indebidas.md
+    annex: 5
     title: Anexo 5 criterios y practicas indebidas
     topic: rgce-anexos
     source_ids: [mx_sidof_rgce_2026_anexos_3_20, mx_sidof_rgce_2026_mod1_anexos]
     instrument_ids: [mx_rgce_2026]
   - <<: *corpus
     path: data/corpus/anexo-06-consejo-clasificacion-arancelaria.md
+    annex: 6
     title: Anexo 6 consejo de clasificacion arancelaria
     topic: rgce-anexos
     source_ids: [mx_sidof_rgce_2026_anexos_3_20]
     instrument_ids: [mx_rgce_2026]
   - <<: *corpus
     path: data/corpus/anexo-07-ejidatarios-sin-padron.md
+    annex: 7
     title: Anexo 7 ejidatarios sin padron
     topic: rgce-anexos
     source_ids: [mx_sidof_rgce_2026_anexos_3_20]
     instrument_ids: [mx_rgce_2026]
   - <<: *corpus
     path: data/corpus/anexo-08-uso-exclusivo-importador-sin-padron.md
+    annex: 8
     title: Anexo 8 uso exclusivo del importador sin padron
     topic: rgce-anexos
     source_ids: [mx_sidof_rgce_2026_anexos_3_20]
     instrument_ids: [mx_rgce_2026]
   - <<: *corpus
     path: data/corpus/anexo-09-exentos-igi-equipo-medico.md
+    annex: 9
     title: Anexo 9 exentos de IGI y equipo medico
     topic: rgce-anexos
     source_ids: [mx_sidof_rgce_2026_anexos_3_20]
     instrument_ids: [mx_rgce_2026]
   - <<: *corpus
     path: data/corpus/anexo-10-padron-sectorial.md
+    annex: 10
     title: Anexo 10 padron sectorial
     topic: rgce-anexos
     source_ids: [mx_sidof_rgce_2026_anexos_3_20]
     instrument_ids: [mx_rgce_2026]
   - <<: *corpus
     path: data/corpus/anexo-11-rutas-fiscales-transito.md
+    annex: 11
     title: Anexo 11 rutas fiscales de transito
     topic: rgce-anexos
     source_ids: [mx_sidof_rgce_2026_anexos_3_20]
     instrument_ids: [mx_rgce_2026]
   - <<: *corpus
     path: data/corpus/anexo-12-exportacion-temporal.md
+    annex: 12
     title: Anexo 12 exportacion temporal
     topic: rgce-anexos
     source_ids: [mx_sidof_rgce_2026_anexos_3_20]
     instrument_ids: [mx_rgce_2026]
   - <<: *corpus
     path: data/corpus/anexo-13-multas-cantidades.md
+    annex: 13
     title: Anexo 13 multas y cantidades
     topic: rgce-anexos
     source_ids: [mx_sidof_rgce_2026]
     instrument_ids: [mx_rgce_2026]
   - <<: *corpus
     path: data/corpus/anexo-14-hidrocarburos-petroliferos.md
+    annex: 14
     title: Anexo 14 hidrocarburos y petroliferos
     topic: rgce-anexos
     source_ids: [mx_sidof_rgce_2026_anexos_3_20]
     instrument_ids: [mx_rgce_2026]
   - <<: *corpus
     path: data/corpus/anexo-15-distancias-plazos-transito.md
+    annex: 15
     title: Anexo 15 distancias y plazos de transito
     topic: rgce-anexos
     source_ids: [mx_sidof_rgce_2026_anexos_3_20]
     instrument_ids: [mx_rgce_2026]
   - <<: *corpus
     path: data/corpus/anexo-16-aduanas-transito-norte-sur.md
+    annex: 16
     title: Anexo 16 aduanas de transito norte sur
     topic: rgce-anexos
     source_ids: [mx_sidof_rgce_2026_anexos_3_20]
     instrument_ids: [mx_rgce_2026]
   - <<: *corpus
     path: data/corpus/anexo-17-sin-transito-internacional.md
+    annex: 17
     title: Anexo 17 mercancias sin transito internacional
     topic: rgce-anexos
     source_ids: [mx_sidof_rgce_2026_anexos_3_20]
     instrument_ids: [mx_rgce_2026]
   - <<: *corpus
     path: data/corpus/anexo-18-sin-deposito-fiscal.md
+    source_status: partial
+    annex: 18
     title: Anexo 18 mercancias sin deposito fiscal
     topic: rgce-anexos
     source_ids: [mx_sidof_rgce_2026_anexos_3_20]
     instrument_ids: [mx_rgce_2026]
   - <<: *corpus
     path: data/corpus/anexo-19-datos-inexactos-multa-184.md
+    annex: 19
     title: Anexo 19 datos inexactos y multa del articulo 184
     topic: rgce-anexos
     source_ids: [mx_sidof_rgce_2026_anexos_3_20]
     instrument_ids: [mx_rgce_2026]
   - <<: *corpus
     path: data/corpus/anexo-20-marcas-nominativas.md
+    annex: 20
     title: Anexo 20 marcas nominativas
     topic: rgce-anexos
     source_ids: [mx_sidof_rgce_2026_anexos_3_20]
     instrument_ids: [mx_rgce_2026]
   - <<: *corpus
     path: data/corpus/anexo-21-aduanas-exclusivas.md
+    source_status: partial
+    annex: 21
     title: Anexo 21 aduanas exclusivas
     topic: rgce-anexos
     source_ids: [mx_sidof_rgce_2026_anexos_21_30]
     instrument_ids: [mx_rgce_2026]
   - <<: *corpus
     path: data/corpus/anexo-22.md
+    source_status: partial
+    annex: 22
     title: Anexo 22 instructivo del pedimento
     topic: rgce-anexos
     source_ids: [mx_sidof_rgce_2026_anexos_21_30, mx_sidof_rgce_2026_mod1_anexos]
     instrument_ids: [mx_rgce_2026]
   - <<: *corpus
     path: data/corpus/anexo-23-mercancias-peligrosas-muestreo.md
+    annex: 23
     title: Anexo 23 mercancias peligrosas para muestreo
     topic: rgce-anexos
     source_ids: [mx_sidof_rgce_2026_anexos_21_30]
     instrument_ids: [mx_rgce_2026]
   - <<: *corpus
     path: data/corpus/anexo-24-control-inventarios-immex.md
+    annex: 24
     title: Anexo 24 control de inventarios IMMEX
     topic: rgce-anexos
     source_ids: [mx_sidof_rgce_2026_anexos_21_30]
     instrument_ids: [mx_rgce_2026, mx_programa_immex]
   - <<: *corpus
     path: data/corpus/anexo-25-puntos-revision-franja.md
+    annex: 25
     title: Anexo 25 puntos de revision de franja
     topic: rgce-anexos
     source_ids: [mx_sidof_rgce_2026_anexos_21_30]
     instrument_ids: [mx_rgce_2026]
   - <<: *corpus
     path: data/corpus/anexo-26-noms-informacion-comercial.md
+    annex: 26
     title: Anexo 26 NOM de informacion comercial
     topic: rgce-anexos
     source_ids: [mx_sidof_rgce_2026_anexos_21_30]
     instrument_ids: [mx_rgce_2026]
   - <<: *corpus
     path: data/corpus/anexo-27-fracciones-sin-iva.md
+    annex: 27
     title: Anexo 27 fracciones sin IVA
     topic: rgce-anexos
     source_ids: [mx_sidof_rgce_2026_anexos_21_30]
     instrument_ids: [mx_rgce_2026, mx_ley_iva]
   - <<: *corpus
     path: data/corpus/anexo-28-mercancias-certificacion-iva-ieps.md
+    annex: 28
     title: Anexo 28 mercancias para certificacion IVA IEPS
     topic: rgce-anexos
     source_ids: [mx_sidof_rgce_2026_anexos_21_30]
     instrument_ids: [mx_rgce_2026, mx_ley_iva, mx_ley_ieps]
   - <<: *corpus
     path: data/corpus/anexo-29-regimenes-prohibidos.md
+    source_status: partial
+    annex: 29
     title: Anexo 29 mercancias en regimenes prohibidos
     topic: rgce-anexos
     source_ids: [mx_sidof_rgce_2026_anexos_21_30, mx_sidof_rgce_2026_mod1_anexos]
     instrument_ids: [mx_rgce_2026]
   - <<: *corpus
     path: data/corpus/anexo-30-scccyg.md
+    annex: 30
     title: Anexo 30 sistema de control de creditos y garantias
     topic: rgce-anexos
     source_ids: [mx_sidof_rgce_2026_anexos_21_30]
     instrument_ids: [mx_rgce_2026]
   - <<: *corpus
     path: data/corpus/anexos-formatos-tramites.md
+    source_status: partial
     title: Sintesis de formatos y tramites RGCE
     topic: rgce-anexos
     source_ids: [mx_sidof_rgce_2026_anexo_1, mx_sidof_rgce_2026_anexo_2]
     instrument_ids: [mx_rgce_2026]
   - <<: *corpus
     path: data/corpus/anexos-riesgo-logistica.md
+    source_status: partial
     title: Sintesis de anexos de riesgo y logistica
     topic: rgce-anexos
     source_ids: [mx_sidof_rgce_2026_anexos_3_20, mx_sidof_rgce_2026_anexos_21_30]
@@ -376,6 +416,7 @@ pages:
     legal_authority: non_authoritative
   - <<: *corpus
     path: data/corpus/criterios-anam-sat.md
+    source_status: partial
     title: Criterios ANAM y SAT
     topic: aduana
     source_ids: [mx_gob_anam, mx_sidof_rgce_2026_anexos_3_20]
@@ -395,19 +436,21 @@ pages:
     corpus_status: stale
   - <<: *corpus
     path: data/corpus/noms-comercio-exterior.md
+    source_status: partial
     title: NOM en comercio exterior
     topic: rrna
     source_ids: [mx_sidof_reglas_se_2022, mx_diputados_ley_infraestructura_calidad]
     instrument_ids: [mx_reglas_criterios_se, mx_ley_infraestructura_calidad]
   - <<: *corpus
     path: data/corpus/noms-maestro-anexo-241.md
+    source_status: partial
     title: Documento maestro del Anexo 2.4.1
     topic: rrna
     source_ids: [mx_sidof_reglas_se_2022, mx_sidof_reglas_se_mod_20260529]
     instrument_ids: [mx_reglas_criterios_se]
     current_through: 2026-05-30
     legal_review_status: reviewed
-    corpus_status: current
+    corpus_status: partial
   - <<: *corpus
     path: data/corpus/operacion-comex-base.md
     title: Base operativa de comercio exterior
@@ -434,13 +477,14 @@ pages:
     legal_authority: non_authoritative
   - <<: *corpus
     path: data/corpus/rgce-2026.md
+    source_status: partial
     title: Digest de RGCE 2026
     topic: rgce
     source_ids: [mx_sidof_rgce_2026, mx_sidof_rgce_2026_mod1, mx_sidof_rgce_2026_mod1_anexos]
     instrument_ids: [mx_rgce_2026]
     current_through: 2026-05-22
     legal_review_status: reviewed
-    corpus_status: current
+    corpus_status: partial
   - <<: *corpus
     path: data/corpus/tigie-nico-notas.md
     title: TIGIE, NICO y notas
@@ -463,34 +507,34 @@ pages:
     topic: rrna
     source_ids: [mx_diputados_lce_current, mx_diputados_reg_lce, mx_sidof_reglas_se_2022]
     instrument_ids: [mx_ley_comercio_exterior, mx_reglamento_ley_comercio_exterior, mx_reglas_criterios_se]
-    source_status: current
+    source_status: partial
     legal_review_status: reviewed
     current_through: 2026-08-15
   - <<: *wiki
     path: docs/wiki/rrna/reglas-criterios-se.md
     title: Reglas y criterios de la Secretaria de Economia
     topic: rrna
-    source_ids: [mx_sidof_reglas_se_2022, mx_sidof_reglas_se_mod_20250902, mx_sidof_reglas_se_mod_20260212, mx_sidof_reglas_se_mod_20260402, mx_sidof_reglas_se_mod_20260528, mx_sidof_reglas_se_mod_20260529]
+    source_ids: [mx_sidof_reglas_se_2022, mx_sidof_reglas_se_mod_20250902, mx_sidof_reglas_se_mod_20260212, mx_sidof_reglas_se_mod_20260402, mx_sidof_reglas_se_mod_20260528, mx_sidof_reglas_se_mod_20260529, mx_sidof_reglas_se_mod_20260928, mx_sidof_reglas_se_mod_20261029, mx_sidof_reglas_se_mod_20261030, mx_sidof_reglas_se_mod_20261124, mx_sidof_reglas_se_mod_20261229, mx_sidof_reglas_se_mod_20261230]
     instrument_ids: [mx_reglas_criterios_se]
-    source_status: current
+    source_status: partial
     legal_review_status: reviewed
     current_through: 2026-08-15
   - <<: *wiki
     path: docs/wiki/rrna/anexo-2-2-1.md
     title: Anexo 2.2.1 permisos y avisos
     topic: rrna
-    source_ids: [mx_sidof_reglas_se_2022, mx_sidof_reglas_se_mod_20260528, mx_sidof_reglas_se_mod_20260529]
+    source_ids: [mx_sidof_reglas_se_2022, mx_sidof_reglas_se_mod_20260528, mx_sidof_reglas_se_mod_20260529, mx_sidof_reglas_se_mod_20261029, mx_sidof_reglas_se_mod_20261124]
     instrument_ids: [mx_reglas_criterios_se]
-    source_status: current
+    source_status: partial
     legal_review_status: reviewed
     current_through: 2026-08-15
   - <<: *wiki
     path: docs/wiki/rrna/anexo-2-4-1.md
     title: Anexo 2.4.1 NOM en punto de entrada
     topic: rrna
-    source_ids: [mx_sidof_reglas_se_2022, mx_sidof_reglas_se_mod_20260529, mx_diputados_ley_infraestructura_calidad]
+    source_ids: [mx_sidof_reglas_se_2022, mx_sidof_reglas_se_mod_20260529, mx_sidof_reglas_se_mod_20260928, mx_sidof_reglas_se_mod_20261230, mx_diputados_ley_infraestructura_calidad]
     instrument_ids: [mx_reglas_criterios_se, mx_ley_infraestructura_calidad]
-    source_status: current
+    source_status: partial
     legal_review_status: reviewed
     current_through: 2026-08-15
   - <<: *wiki
@@ -506,17 +550,17 @@ pages:
     topic: aduana
     source_ids: [mx_diputados_ley_aduanera, mx_sidof_rgce_2026]
     instrument_ids: [mx_ley_aduanera, mx_rgce_2026]
-    source_status: current
+    source_status: partial
     legal_review_status: reviewed
     current_through: 2026-08-15
   - <<: *wiki
     path: docs/wiki/aduana/cambios-2026.md
     title: Cambios relevantes de 2026
     topic: aduana
-    source_ids: [mx_sidof_rla_reform_20260223, mx_sidof_lineamientos_159bis_20260331, mx_sidof_ligie_prosec_20260423, mx_sidof_lce_reform_20260501, mx_sidof_ventanilla_unica_20260504, mx_sidof_rgce_2026_mod1, mx_sidof_reglas_se_mod_20260529]
+    source_ids: [mx_sidof_rla_reform_20260223, mx_sidof_lineamientos_159bis_20260331, mx_sidof_ligie_prosec_20260423, mx_sidof_lce_reform_20260501, mx_sidof_ventanilla_unica_20260504, mx_sidof_rgce_2026_mod1, mx_sidof_rgce_2026_mod2, mx_sidof_rgce_2026_mod3, mx_sidof_rgce_2026_mod4, mx_sidof_reglas_se_mod_20260529]
     instrument_ids: [mx_reglamento_ley_aduanera, mx_lineamientos_159bis_2026, mx_ligie, mx_programa_prosec, mx_ley_comercio_exterior, mx_ventanilla_unica_2026, mx_rgce_2026, mx_reglas_criterios_se]
-    source_status: current
-    legal_review_status: reviewed
+    source_status: partial
+    legal_review_status: pending_review
     current_through: 2026-08-15
   - <<: *wiki
     path: docs/wiki/contribuciones/impuestos-importacion.md
@@ -554,7 +598,7 @@ pages:
     source_ids: [mx_diputados_ley_aduanera, mx_sidof_rgce_2026, mx_sidof_ventanilla_unica_20260504, mx_vucem_portal]
     instrument_ids: [mx_ley_aduanera, mx_rgce_2026, mx_ventanilla_unica_2026]
     current_through: 2026-08-15
-    source_status: current
+    source_status: partial
     legal_review_status: reviewed
 
   - <<: *wiki
@@ -564,7 +608,7 @@ pages:
     source_ids: [mx_diputados_ley_aduanera, mx_sidof_rgce_2026, mx_gob_anam, mx_vucem_portal]
     instrument_ids: [mx_ley_aduanera, mx_rgce_2026]
     current_through: 2026-08-15
-    source_status: current
+    source_status: partial
     legal_review_status: reviewed
 
   - <<: *wiki
@@ -574,5 +618,5 @@ pages:
     source_ids: [mx_diputados_ley_aduanera, mx_sidof_rgce_2026]
     instrument_ids: [mx_ley_aduanera, mx_rgce_2026]
     current_through: 2026-08-15
-    source_status: current
+    source_status: partial
     legal_review_status: reviewed

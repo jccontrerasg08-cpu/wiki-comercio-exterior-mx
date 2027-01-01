@@ -1,10 +1,15 @@
 policy_version: 1
 minimums:
-  retrieval_eligible_pages: 15
+  # 2026-12-29: 15 -> 11 because pages behind the RGCE 2026 amendments (2nd-4th) are no longer
+  # treated as current answers; raise it again as those pages are rebuilt and reviewed.
+  # 2026-12-30: 11 -> 6 because the 5 pages behind the SE Reglas y criterios amendments
+  # (28-09 to 30-12-2026) are no longer treated as current answers either.
+  retrieval_eligible_pages: 6
   pages_with_sources: 69
   pages_with_instruments: 66
   legally_reviewed_pages: 15
 maximums:
-  pending_legal_review_pages: 59
-  non_current_corpus_pages: 40
+  pending_legal_review_pages: 60
+  # 2026-12-30: 41 -> 42 for the Anexo 2.4.1 master document (behind 2 amendments).
+  non_current_corpus_pages: 42
   unknown_source_status_pages: 1

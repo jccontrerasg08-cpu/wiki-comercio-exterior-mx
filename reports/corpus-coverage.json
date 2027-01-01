@@ -5,7 +5,8 @@
       "risk_reasons": [
         "corpus_not_current",
         "extraction_incomplete",
-        "pending_legal_review"
+        "pending_legal_review",
+        "source_not_current"
       ],
       "section": "corpus"
     },
@@ -14,7 +15,8 @@
       "risk_reasons": [
         "corpus_not_current",
         "extraction_incomplete",
-        "pending_legal_review"
+        "pending_legal_review",
+        "source_not_current"
       ],
       "section": "corpus"
     },
@@ -158,7 +160,8 @@
       "risk_reasons": [
         "corpus_not_current",
         "extraction_incomplete",
-        "pending_legal_review"
+        "pending_legal_review",
+        "source_not_current"
       ],
       "section": "corpus"
     },
@@ -185,7 +188,8 @@
       "risk_reasons": [
         "corpus_not_current",
         "extraction_incomplete",
-        "pending_legal_review"
+        "pending_legal_review",
+        "source_not_current"
       ],
       "section": "corpus"
     },
@@ -194,7 +198,8 @@
       "risk_reasons": [
         "corpus_not_current",
         "extraction_incomplete",
-        "pending_legal_review"
+        "pending_legal_review",
+        "source_not_current"
       ],
       "section": "corpus"
     },
@@ -257,7 +262,8 @@
       "risk_reasons": [
         "corpus_not_current",
         "extraction_incomplete",
-        "pending_legal_review"
+        "pending_legal_review",
+        "source_not_current"
       ],
       "section": "corpus"
     },
@@ -275,7 +281,8 @@
       "risk_reasons": [
         "corpus_not_current",
         "extraction_incomplete",
-        "pending_legal_review"
+        "pending_legal_review",
+        "source_not_current"
       ],
       "section": "corpus"
     },
@@ -284,7 +291,8 @@
       "risk_reasons": [
         "corpus_not_current",
         "extraction_incomplete",
-        "pending_legal_review"
+        "pending_legal_review",
+        "source_not_current"
       ],
       "section": "corpus"
     },
@@ -304,7 +312,8 @@
       "risk_reasons": [
         "corpus_not_current",
         "extraction_incomplete",
-        "pending_legal_review"
+        "pending_legal_review",
+        "source_not_current"
       ],
       "section": "corpus"
     },
@@ -333,14 +342,17 @@
       "risk_reasons": [
         "corpus_not_current",
         "extraction_incomplete",
-        "pending_legal_review"
+        "pending_legal_review",
+        "source_not_current"
       ],
       "section": "corpus"
     },
     {
       "path": "data/corpus/noms-maestro-anexo-241.md",
       "risk_reasons": [
-        "extraction_incomplete"
+        "corpus_not_current",
+        "extraction_incomplete",
+        "source_not_current"
       ],
       "section": "corpus"
     },
@@ -375,7 +387,9 @@
     {
       "path": "data/corpus/rgce-2026.md",
       "risk_reasons": [
-        "extraction_incomplete"
+        "corpus_not_current",
+        "extraction_incomplete",
+        "source_not_current"
       ],
       "section": "corpus"
     },
@@ -390,6 +404,14 @@
     },
     {
       "path": "docs/wiki/aduana/anam.md",
+      "risk_reasons": [
+        "pending_legal_review",
+        "source_not_current"
+      ],
+      "section": "aduana"
+    },
+    {
+      "path": "docs/wiki/aduana/cambios-2026.md",
       "risk_reasons": [
         "pending_legal_review",
         "source_not_current"
@@ -413,9 +435,30 @@
       "section": "aduana"
     },
     {
+      "path": "docs/wiki/aduana/infracciones-pama.md",
+      "risk_reasons": [
+        "source_not_current"
+      ],
+      "section": "aduana"
+    },
+    {
+      "path": "docs/wiki/aduana/manifestacion-valor.md",
+      "risk_reasons": [
+        "source_not_current"
+      ],
+      "section": "aduana"
+    },
+    {
       "path": "docs/wiki/aduana/pedimento-rgce.md",
       "risk_reasons": [
         "pending_legal_review",
+        "source_not_current"
+      ],
+      "section": "aduana"
+    },
+    {
+      "path": "docs/wiki/aduana/proceso-despacho.md",
+      "risk_reasons": [
         "source_not_current"
       ],
       "section": "aduana"
@@ -425,6 +468,13 @@
       "risk_reasons": [
         "extraction_incomplete",
         "missing_instrument_reference",
+        "source_not_current"
+      ],
+      "section": "aduana"
+    },
+    {
+      "path": "docs/wiki/aduana/regimenes-aduaneros.md",
+      "risk_reasons": [
         "source_not_current"
       ],
       "section": "aduana"
@@ -569,15 +619,43 @@
         "source_not_current"
       ],
       "section": "programas"
+    },
+    {
+      "path": "docs/wiki/rrna/anexo-2-2-1.md",
+      "risk_reasons": [
+        "source_not_current"
+      ],
+      "section": "rrna"
+    },
+    {
+      "path": "docs/wiki/rrna/anexo-2-4-1.md",
+      "risk_reasons": [
+        "source_not_current"
+      ],
+      "section": "rrna"
+    },
+    {
+      "path": "docs/wiki/rrna/index.md",
+      "risk_reasons": [
+        "source_not_current"
+      ],
+      "section": "rrna"
+    },
+    {
+      "path": "docs/wiki/rrna/reglas-criterios-se.md",
+      "risk_reasons": [
+        "source_not_current"
+      ],
+      "section": "rrna"
     }
   ],
   "latest_reviewed_at": "2026-08-15",
   "schema_version": 1,
   "sections": [
     {
-      "legally_reviewed_pages": 8,
-      "pages_needing_attention": 5,
-      "retrieval_eligible_pages": 7,
+      "legally_reviewed_pages": 7,
+      "pages_needing_attention": 10,
+      "retrieval_eligible_pages": 2,
       "section": "aduana",
       "total_pages": 12
     },
@@ -598,7 +676,7 @@
     {
       "legally_reviewed_pages": 2,
       "pages_needing_attention": 43,
-      "retrieval_eligible_pages": 2,
+      "retrieval_eligible_pages": 0,
       "section": "corpus",
       "total_pages": 43
     },
@@ -632,8 +710,8 @@
     },
     {
       "legally_reviewed_pages": 4,
-      "pages_needing_attention": 0,
-      "retrieval_eligible_pages": 4,
+      "pages_needing_attention": 4,
+      "retrieval_eligible_pages": 0,
       "section": "rrna",
       "total_pages": 4
     },
@@ -647,9 +725,8 @@
   ],
   "status_counts": {
     "corpus_status": {
-      "current": 2,
       "not_applicable": 38,
-      "partial": 39,
+      "partial": 41,
       "stale": 1
     },
     "extraction_status": {
@@ -658,26 +735,26 @@
     },
     "legal_review_status": {
       "not_applicable": 1,
-      "pending_review": 59,
-      "reviewed": 20
+      "pending_review": 60,
+      "reviewed": 19
     },
     "source_status": {
-      "current": 57,
-      "partial": 22,
+      "current": 36,
+      "partial": 43,
       "unknown": 1
     }
   },
   "summary": {
     "corpus_pages": 43,
     "distinct_instrument_ids": 20,
-    "distinct_source_ids": 50,
-    "legally_reviewed_pages": 20,
-    "non_current_corpus_pages": 40,
-    "pages_needing_attention": 65,
+    "distinct_source_ids": 59,
+    "legally_reviewed_pages": 19,
+    "non_current_corpus_pages": 42,
+    "pages_needing_attention": 74,
     "pages_with_instruments": 70,
     "pages_with_sources": 74,
-    "pending_legal_review_pages": 59,
-    "retrieval_eligible_pages": 17,
+    "pending_legal_review_pages": 60,
+    "retrieval_eligible_pages": 6,
     "total_pages": 80,
     "unknown_source_status_pages": 1,
     "wiki_pages": 37

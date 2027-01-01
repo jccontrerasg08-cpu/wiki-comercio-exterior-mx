@@ -1,5 +1,9 @@
 # Anexo 22 — Instructivo para el Llenado del Pedimento (RGCE 2026)
 
+> **Desde el 1 de enero de 2027 aplica el Anexo 22 de las RGCE 2027**, publicado con ellas en el DOF el 29-12-2026. Esta página describe el de 2026 y queda como referencia histórica. Consulta [RGCE y anexos (SIDOF)](https://jccontrerasg08-cpu.github.io/wiki-comercio-exterior-mx/catalog/mexico/rgce/#rgce-2027).
+
+> **Pendiente de integrar:** el cuerpo de este resumen describe la versión base y no integra las Resoluciones de Modificaciones 2ª (DOF 22-09-2026) y 3ª (DOF 23-11-2026) a las RGCE 2026. Sus cambios principales están en «Cambios publicados después de la versión base», al final. Consulta las notas en [RGCE y anexos (SIDOF)](https://jccontrerasg08-cpu.github.io/wiki-comercio-exterior-mx/catalog/mexico/rgce/) antes de usarlo.
+
 **Fuente oficial:** SAT / DOF 15-01-2026
 **Fundamento:** Arts. 2o. fracc. XVI, 6o., 36, 36-A, 37, 37-A y 39 de la Ley Aduanera; art. 6o. del Reglamento; regla 3.1.41. RGCE 2026
 **URL oficial (PDF completo):** https://www.sat.gob.mx/minisitio/NormatividadRMFyRGCE/documentos2026/rgce/anexos/Anexo22delasRGCEpara2026.pdf
@@ -61,3 +65,10 @@ Para responder preguntas sobre llenado del pedimento:
 3. El Apéndice 1 (aduana-sección) es crítico para verificar la clave de 3 posiciones — especialmente relevante para las nuevas secciones de Tijuana y la aduana Dos Bocas (2026).
 4. Para clave de fracción arancelaria/NICO → cruzar con `tigie-nico-notas.md`.
 5. Para identificadores que activan NOMs/permisos → cruzar con `noms-comercio-exterior.md`.
+
+## Cambios publicados después de la versión base
+
+Resumen tomado del texto de cada resolución en el DOF. El resto de la página sigue describiendo la versión base; ante cualquier diferencia manda el DOF. Pendiente de revisión legal.
+
+- **Segunda Modificación** ([2ª Resolución, DOF 22-09-2026](https://dof.gob.mx/nota_detalle.php?codigo=5799243&fecha=22/09/2026), en vigor el 23-09-2026): cambia los apéndices 6 (recintos fiscalizados), 8 (identificadores; p. ej. **AO**, Agencia Aduanal, y **EX**, exención de cuenta aduanera de garantía en mercancías con precio estimado), 9 (regulaciones no arancelarias; clave **C1** de la Secretaría de Economía) y 13 (formas de pago).
+- **Tercera Modificación** ([3ª Resolución, DOF 23-11-2026](https://dof.gob.mx/nota_detalle.php?codigo=5804604&fecha=23/11/2026), en vigor el 24-11-2026): agrega al Apéndice 1 la aduana 53, sección 4, **Aeropuerto Internacional de Tulum** (Felipe Carrillo Puerto, Quintana Roo), y al Apéndice 9 la clave **CL, Certificado Laboral para la Agroexportación** de la Secretaría del Trabajo y Previsión Social.

@@ -9,7 +9,9 @@ import hashlib
 import json
 from pathlib import Path
 import re
-from typing import Any, Mapping
+import sys
+import time
+from typing import Any, Callable, Mapping
 from urllib.parse import urlparse
 
 from scripts.snice_intelligence import (
@@ -33,6 +35,13 @@ OUTPUT_NAMES = {
 }
 _DATE_PAIR = re.compile(r"_\d{8}-\d{8}", re.IGNORECASE)
 _STATE_METADATA_FIELDS = ("bytes", "last_modified", "source_url")
+_TRANSIENT_HTTP_STATUSES = frozenset({408, 425, 429, 500, 502, 503, 504})
+_ATTEMPTS = 3
+_BACKOFF_S = 5.0
+
+
+class TransientSniceError(ValueError):
+    """A SNICE response that may succeed on a later attempt (timeouts, 5xx)."""
 
 
 @dataclass(frozen=True, slots=True)
@@ -74,11 +83,32 @@ def fetch_index_html(
     url: str = SNICE_INDEX_URL,
     *,
     policy: DiscoveryPolicy | None = None,
+    sleeper: Callable[[float], None] = time.sleep,
 ) -> str:
-    """Fetch the Apache-style collection index with strict host and size bounds."""
+    """Fetch the Apache-style collection index with strict host and size bounds.
+
+    Network errors (including read timeouts) and HTTP 408/425/429/5xx are retried
+    up to 3 times (waits of 5 s and 10 s). Any other problem
+    (wrong host, redirect, media type, size, missing markers) fails immediately.
+    """
 
     selected = policy or DiscoveryPolicy()
     _validate_collection_url(url, selected)
+    last_error: Exception | None = None
+    for attempt in range(_ATTEMPTS):
+        try:
+            return _fetch_index_once(transport, url, selected)
+        except (OSError, TransientSniceError) as exc:
+            # requests' exceptions (ReadTimeout, ConnectionError) subclass OSError.
+            last_error = exc
+        if attempt + 1 < _ATTEMPTS:
+            sleeper(_BACKOFF_S * (2**attempt))
+    raise TransientSniceError(
+        f"SNICE index unavailable after {_ATTEMPTS} attempts: {last_error}"
+    ) from last_error
+
+
+def _fetch_index_once(transport: Any, url: str, selected: DiscoveryPolicy) -> str:
     response = transport.get(
         url,
         timeout=selected.timeout_s,
@@ -91,6 +121,8 @@ def fetch_index_html(
     )
     try:
         status = int(response.status_code)
+        if status in _TRANSIENT_HTTP_STATUSES:
+            raise TransientSniceError(f"SNICE index returned HTTP {status}")
         if status != 200:
             raise ValueError(f"SNICE index returned HTTP {status}")
         final_url = str(getattr(response, "url", url))
@@ -575,7 +607,11 @@ def main(argv: list[str] | None = None) -> int:
 
         policy = DiscoveryPolicy(timeout_s=args.timeout, max_bytes=args.max_bytes)
         with requests.Session() as session:
-            index_html = fetch_index_html(session, args.url, policy=policy)
+            try:
+                index_html = fetch_index_html(session, args.url, policy=policy)
+            except TransientSniceError as exc:
+                print(f"snice_discovery: {exc}", file=sys.stderr)
+                return 1
 
     previous_state = None
     if args.state and args.state.exists():

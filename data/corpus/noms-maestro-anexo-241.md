@@ -5,6 +5,8 @@ legal_checked_at: 2026-08-14
 # NOMs en Comercio Exterior — Documento Maestro del Anexo 2.4.1
 # Acuerdo de Reglas y Criterios de la Secretaría de Economía (RCSE)
 
+> **Pendiente de integrar:** este documento no incluye las modificaciones al Anexo 2.4.1 publicadas en el DOF el 28-09-2026 (nota 5799697) y el 30-12-2026 (nota 5809925). La segunda agrega fracciones de acero para la construcción (NOM-251-SE-2025) y de cementos hidráulicos (NOM-EM-023-SE-2026). Consulta el resumen en la página del [Anexo 2.4.1](../../docs/wiki/rrna/anexo-2-4-1.md) y el DOF antes de usarlo.
+
 ---
 
 ## METADATOS DE ESTE DOCUMENTO

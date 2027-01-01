@@ -58,28 +58,40 @@ Transport availability is not a legal-status decision. Publication events are re
 | `mx_sidof_rgce_2026_mod1_anexos`<br>Anexos 5, 22 y 29 Primera Modificacion RGCE 2026 | MEX | primary_legal | mx_rgce_2026 / current | yes | 365 | 2026-05-20 | [open](https://sidof.segob.gob.mx/notas/5787982) |
 | `mx_sidof_immex_suspension_2026`<br>Aviso IMMEX de programas suspendidos por reporte anual 2025 | MEX | official_administrative | mx_programa_immex / partial | yes | 365 | 2026-06-30 | [open](https://sidof.segob.gob.mx/notas/5792091) |
 | `mx_sidof_rgce_2025_mod4`<br>Cuarta Modificacion RGCE 2025 | MEX | primary_legal | mx_rgce_2025 / superseded | yes | 365 | 2025-07-28 | [open](https://sidof.segob.gob.mx/notas/5763997) |
+| `mx_sidof_rgce_2026_mod4`<br>Cuarta Resolución de Modificaciones a las RGCE para 2026 y Anexo 2 | MEX | primary_legal | mx_rgce_2026 / current | yes | 365 | 2026-12-07 | [open](https://sidof.segob.gob.mx/notas/5806775) |
 | `mx_sidof_ligie_prosec_20260423`<br>Decreto de modificacion a la TIGIE y PROSEC de 23 de abril de 2026 | MEX | primary_legal | mx_ligie / current<br>mx_programa_prosec / partial | yes | 365 | 2026-04-23 | [open](https://sidof.segob.gob.mx/notas/5785818) |
 | `mx_sidof_lce_reform_20260501`<br>Decreto de reforma a la Ley de Comercio Exterior en materia agroexportadora | MEX | primary_legal | mx_ley_comercio_exterior / current | yes | 365 | 2026-05-01 | [open](https://sidof.segob.gob.mx/notas/5786538) |
 | `mx_sidof_immex_reform_20241219`<br>Decreto de reforma al Programa IMMEX de 19 de diciembre de 2024 | MEX | primary_legal | mx_programa_immex / partial | yes | 365 | 2024-12-19 | [open](https://sidof.segob.gob.mx/notas/5745788) |
 | `mx_sidof_immex_reform_20250828`<br>Decreto de reforma al Programa IMMEX de 28 de agosto de 2025 | MEX | primary_legal | mx_programa_immex / partial | yes | 365 | 2025-08-28 | [open](https://sidof.segob.gob.mx/notas/5766797) |
 | `mx_sidof_rla_reform_20260223`<br>Decreto de reforma al Reglamento de la Ley Aduanera | MEX | primary_legal | mx_reglamento_ley_aduanera / current | yes | 365 | 2026-02-23 | [open](https://sidof.segob.gob.mx/notas/5780677) |
 | `mx_sidof_ventanilla_unica_20260504`<br>Decreto por el que se habilita la Ventanilla Unica de Tramites de Comercio Exterior | MEX | primary_legal | mx_ventanilla_unica_2026 / current | yes | 365 | 2026-05-04 | [open](https://sidof.segob.gob.mx/notas/5786598) |
+| `mx_sidof_decreto_tarifa_20261013`<br>Decreto por el que se modifica la Tarifa de la LIGIE (13 de octubre de 2026) | MEX | primary_legal | mx_ligie / current | yes | 365 | 2026-10-13 | [open](https://sidof.segob.gob.mx/notas/5800977) |
+| `mx_sidof_decreto_ley_aduanera_20261023`<br>Decreto por el que se reforman y adicionan diversas disposiciones de la Ley Aduanera (23 de octubre de 2026) | MEX | primary_legal | mx_ley_aduanera / current | yes | 365 | 2026-10-23 | [open](https://sidof.segob.gob.mx/notas/5802077) |
 | `mx_sidof_decreto_20251229`<br>Decreto TIGIE 29 de diciembre de 2025 | MEX | primary_legal | mx_ligie / current | yes | 365 | 2025-12-29 | [open](https://sidof.segob.gob.mx/notas/5777376) |
 | `mx_sidof_reglas_se_mod_20260212`<br>Modificacion a Reglas y criterios SE de 12 de febrero de 2026 | MEX | primary_legal | mx_reglas_criterios_se / current | yes | 365 | 2026-02-12 | [open](https://sidof.segob.gob.mx/notas/5779942) |
 | `mx_sidof_reglas_se_mod_20260402`<br>Modificacion a Reglas y criterios SE de 2 de abril de 2026 | MEX | primary_legal | mx_reglas_criterios_se / current | yes | 365 | 2026-04-02 | [open](https://sidof.segob.gob.mx/notas/5783929) |
 | `mx_sidof_reglas_se_mod_20250902`<br>Modificacion a Reglas y criterios SE de 2 de septiembre de 2025 | MEX | primary_legal | mx_reglas_criterios_se / current | yes | 365 | 2025-09-02 | [open](https://sidof.segob.gob.mx/notas/5767158) |
+| `mx_sidof_reglas_se_mod_20261124`<br>Modificacion a Reglas y criterios SE de 24 de noviembre de 2026 | MEX | primary_legal | mx_reglas_criterios_se / current | yes | 365 | 2026-11-24 | [open](https://sidof.segob.gob.mx/notas/5804790) |
 | `mx_sidof_reglas_se_mod_20260528`<br>Modificacion a Reglas y criterios SE de 28 de mayo de 2026 | MEX | primary_legal | mx_reglas_criterios_se / current | yes | 365 | 2026-05-28 | [open](https://sidof.segob.gob.mx/notas/5788843) |
+| `mx_sidof_reglas_se_mod_20260928`<br>Modificacion a Reglas y criterios SE de 28 de septiembre de 2026 | MEX | primary_legal | mx_reglas_criterios_se / current | yes | 365 | 2026-09-28 | [open](https://sidof.segob.gob.mx/notas/5799697) |
+| `mx_sidof_reglas_se_mod_20261229`<br>Modificacion a Reglas y criterios SE de 29 de diciembre de 2026 | MEX | primary_legal | mx_reglas_criterios_se / current | yes | 365 | 2026-12-29 | [open](https://sidof.segob.gob.mx/notas/5809159) |
 | `mx_sidof_reglas_se_mod_20260529`<br>Modificacion a Reglas y criterios SE de 29 de mayo de 2026 | MEX | primary_legal | mx_reglas_criterios_se / current | yes | 365 | 2026-05-29 | [open](https://sidof.segob.gob.mx/notas/5788992) |
+| `mx_sidof_reglas_se_mod_20261029`<br>Modificacion a Reglas y criterios SE de 29 de octubre de 2026 | MEX | primary_legal | mx_reglas_criterios_se / current | yes | 365 | 2026-10-29 | [open](https://sidof.segob.gob.mx/notas/5802465) |
+| `mx_sidof_reglas_se_mod_20261230`<br>Modificacion a Reglas y criterios SE de 30 de diciembre de 2026 | MEX | primary_legal | mx_reglas_criterios_se / current | yes | 365 | 2026-12-30 | [open](https://sidof.segob.gob.mx/notas/5809925) |
+| `mx_sidof_reglas_se_mod_20261030`<br>Modificacion a Reglas y criterios SE de 30 de octubre de 2026 | MEX | primary_legal | mx_reglas_criterios_se / current | yes | 365 | 2026-10-30 | [open](https://sidof.segob.gob.mx/notas/5802604) |
 | `mx_sidof_rgce_2025_mod1`<br>Primera Modificacion RGCE 2025 y anexos 1, 2, 19 y 22 | MEX | primary_legal | mx_rgce_2025 / superseded | yes | 365 | 2025-04-07 | [open](https://sidof.segob.gob.mx/notas/5754200) |
 | `mx_sidof_rgce_2026_mod1`<br>Primera Modificacion RGCE 2026 | MEX | primary_legal | mx_rgce_2026 / current | yes | 365 | 2026-05-14 | [open](https://sidof.segob.gob.mx/notas/5787425) |
 | `mx_sidof_rgce_2025_mod5`<br>Quinta Modificacion RGCE 2025 y anexos 1, 2 y 5 | MEX | primary_legal | mx_rgce_2025 / superseded | yes | 365 | 2025-10-21 | [open](https://sidof.segob.gob.mx/notas/5770439) |
+| `mx_sidof_rgce_2027`<br>Reglas Generales de Comercio Exterior para 2027 y sus Anexos 13 y 22 | MEX | primary_legal | mx_rgce_2027 / pending_review | yes | 365 | 2026-12-29 | [open](https://sidof.segob.gob.mx/notas/5809155) |
 | `mx_sidof_reglas_se_2022`<br>Reglas y criterios de comercio exterior de la Secretaria de Economia | MEX | primary_legal | mx_reglas_criterios_se / current | yes | 365 | 2022-05-09 | [open](https://sidof.segob.gob.mx/notas/5651333) |
 | `mx_sidof_rgce_2025_body`<br>RGCE 2025 y Anexo 13 | MEX | primary_legal | mx_rgce_2025 / superseded | yes | 365 | 2024-12-30 | [open](https://sidof.segob.gob.mx/notas/5746326) |
 | `mx_sidof_rgce_2026`<br>RGCE 2026 y Anexo 13 | MEX | primary_legal | mx_rgce_2026 / current | yes | 365 | 2025-12-27 | [open](https://sidof.segob.gob.mx/notas/5777199) |
 | `mx_sidof_rgce_2025_mod2`<br>Segunda Modificacion RGCE 2025 y anexo 22 | MEX | primary_legal | mx_rgce_2025 / superseded | yes | 365 | 2025-05-12 | [open](https://sidof.segob.gob.mx/notas/5757079) |
+| `mx_sidof_rgce_2026_mod2`<br>Segunda Resolución de Modificaciones a las RGCE para 2026 y anexos 1, 2 y 22 | MEX | primary_legal | mx_rgce_2026 / current | yes | 365 | 2026-09-22 | [open](https://sidof.segob.gob.mx/notas/5799243) |
 | `mx_sidof_rgce_2025_mod7`<br>Septima Modificacion RGCE 2025 y Anexo 2 | MEX | primary_legal | mx_rgce_2025 / superseded | yes | 365 | 2025-12-16 | [open](https://sidof.segob.gob.mx/notas/5776301) |
 | `mx_sidof_rgce_2025_mod6`<br>Sexta Modificacion RGCE 2025 | MEX | primary_legal | mx_rgce_2025 / superseded | yes | 365 | 2025-10-23 | [open](https://sidof.segob.gob.mx/notas/5770661) |
 | `mx_sidof_rgce_2025_mod3`<br>Tercera Modificacion RGCE 2025 y anexos 1, 2, 4, 10, 22 y 29 | MEX | primary_legal | mx_rgce_2025 / superseded | yes | 365 | 2025-05-29 | [open](https://sidof.segob.gob.mx/notas/5758614) |
+| `mx_sidof_rgce_2026_mod3`<br>Tercera Resolución de Modificaciones a las RGCE para 2026 y anexos 1, 18, 21, 22 y 29 | MEX | primary_legal | mx_rgce_2026 / current | yes | 365 | 2026-11-23 | [open](https://sidof.segob.gob.mx/notas/5804604) |
 
 ## Douane
 
@@ -171,6 +183,12 @@ Transport availability is not a legal-status decision. Publication events are re
 | `mx_snice_cuotas`<br>SNICE cuotas compensatorias | MEX | official_operational | - | no | 90 | - | [open](https://www.snice.gob.mx/cs/avi/snice/drrnas.cuotascomp.html) |
 | `mx_snice_ligie_info`<br>SNICE LIGIE IMMEX PROSEC RRNA | MEX | official_operational | - | no | 90 | - | [open](https://www.snice.gob.mx/cs/avi/snice/ligie.info22.html) |
 | `mx_snice_mi_fraccion`<br>SNICE Mi Fraccion Arancelaria | MEX | official_operational | - | no | 90 | - | [open](https://www.snice.gob.mx/cs/avi/snice/hce.mi.fraccion.arancelaria.html) |
+
+## SRE Consultoria Juridica
+
+| Source | Jurisdiction | Evidence | Instrument / status | Harvest | Cadence | Published | Official URL |
+|---|---|---|---|---:|---:|---|---|
+| `mx_sre_tratados`<br>Biblioteca Virtual de Tratados Internacionales (SRE) | MEX | official_operational | - | no | 90 | - | [open](https://cja.sre.gob.mx/tratadosmexico/home) |
 
 ## UNSD
 

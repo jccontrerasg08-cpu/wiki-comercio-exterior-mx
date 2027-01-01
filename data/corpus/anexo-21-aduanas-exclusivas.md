@@ -1,5 +1,7 @@
 # Anexo 21 — Aduanas Exclusivas para Tramitar el Despacho Aduanero de Determinado Tipo de Mercancías (RGCE 2026)
 
+> **Pendiente de integrar:** el cuerpo de este resumen describe la versión base y no integra las Resoluciones de Modificaciones 3ª (DOF 23-11-2026) a las RGCE 2026. Sus cambios principales están en «Cambios publicados después de la versión base», al final. Consulta las notas en [RGCE y anexos (SIDOF)](https://jccontrerasg08-cpu.github.io/wiki-comercio-exterior-mx/catalog/mexico/rgce/) antes de usarlo.
+
 **URL oficial:** https://www.sat.gob.mx/minisitio/NormatividadRMFyRGCE/documentos2026/rgce/anexos/Anexo21delasRGCEpara2026.pdf
 **Publicado:** 15-01-2026 | **DOF:** 15-01-2026
 **Portal de actualizaciones:** https://www.sat.gob.mx/minisitio/NormatividadRMFyRGCE/normatividad_rmf_rgce2026.html
@@ -40,3 +42,9 @@ Obtener fracción arancelaria / NICO
 
 ### Nota importante para OEA (Operador Económico Autorizado)
 El beneficio de "despacho en cualquier aduana" (regla 7.3.3., fracción I) no aplica cuando la fracción arancelaria aparece en el Anexo 21. Las empresas OEA también están obligadas a despachar en la aduana exclusiva designada para esas mercancías.
+
+## Cambios publicados después de la versión base
+
+Resumen tomado del texto de cada resolución en el DOF. El resto de la página sigue describiendo la versión base; ante cualquier diferencia manda el DOF. Pendiente de revisión legal.
+
+- **Primera Modificación** ([3ª Resolución, DOF 23-11-2026](https://dof.gob.mx/nota_detalle.php?codigo=5804604&fecha=23/11/2026), en vigor el 24-11-2026): agrega la **Aduana de Salina Cruz** (numeral 21) a las aduanas exclusivas para **bebidas alcohólicas** (apartado I, inciso d) y para **tequila** (apartado V, inciso a).

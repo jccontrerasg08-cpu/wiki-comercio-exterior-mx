@@ -72,6 +72,15 @@ class WorkflowPolicyTests(unittest.TestCase):
         self.assertIn(".snice-state.json", text)
         self.assertIn("steps.snice.outcome == 'failure'", text)
 
+    def test_tavily_relocation_only_proposes_after_probe_failure(self):
+        text = (WORKFLOWS / "source-health.yml").read_text(encoding="utf-8")
+        self.assertIn("python -m scripts.source_relocate", text)
+        self.assertIn("TAVILY_API_KEY: ${{ secrets.TAVILY_API_KEY }}", text)
+        self.assertIn(".tavily-usage.json", text)
+        step = text[text.index("Propose moved pages"):text.index("Discover new SIDOF")]
+        self.assertIn("if: steps.probe.outcome == 'failure'", step)
+        self.assertNotIn("source_relocate", (WORKFLOWS / "ci.yml").read_text(encoding="utf-8"))
+
     def test_archive_and_cross_repo_gates_run_in_ci_and_pages(self):
         for workflow_name in ("ci.yml", "pages.yml"):
             text = (WORKFLOWS / workflow_name).read_text(encoding="utf-8")
