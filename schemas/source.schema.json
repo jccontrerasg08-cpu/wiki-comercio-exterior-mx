@@ -88,6 +88,7 @@
         "max_bytes": {"type": "integer", "minimum": 1},
         "expected_title": {"type": "string", "minLength": 1},
         "expected_path": {"type": "string", "pattern": "^/"},
+        "timeout_seconds": {"type": "integer", "minimum": 1, "maximum": 120},
         "reject_if_contains": {"type": "array", "items": {"type": "string", "minLength": 1}, "uniqueItems": true}
       }
     }

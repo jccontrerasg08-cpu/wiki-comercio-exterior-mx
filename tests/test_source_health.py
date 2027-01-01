@@ -146,6 +146,24 @@ class FlakyTransport:
         return Response()
 
 
+class TimeoutRecordingTransport:
+    def __init__(self):
+        self.timeouts = []
+
+    def get(self, url, **kwargs):
+        self.timeouts.append(kwargs["timeout"])
+        return Response()
+
+
+class TimeoutTests(unittest.TestCase):
+    def test_a_large_annex_note_may_wait_longer_but_never_past_the_cap(self):
+        transport = TimeoutRecordingTransport()
+        probe_source(SOURCE, transport)
+        probe_source({**SOURCE, "probe": {**SOURCE["probe"], "timeout_seconds": 60}}, transport)
+        probe_source({**SOURCE, "probe": {**SOURCE["probe"], "timeout_seconds": 999}}, transport)
+        self.assertEqual(transport.timeouts, [15, 60, 120])
+
+
 class RetryTests(unittest.TestCase):
     def test_a_transient_failure_is_probed_once_more(self):
         transport = FlakyTransport()
