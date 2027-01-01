@@ -5,6 +5,8 @@ from __future__ import annotations
 import argparse
 import hashlib
 import json
+import sys
+import time
 import unicodedata
 from dataclasses import asdict, dataclass
 from datetime import date, timedelta
@@ -159,6 +161,19 @@ def probe_source(
         return ProbeResult(source_id, "unreachable", detail=type(exc).__name__)
 
 
+def probe_with_retry(source: dict, transport: object, pause_seconds: float = 20, sleep=time.sleep) -> ProbeResult:
+    """Probe once more after a pause when the first failure looks transient (no answer or a 5xx)."""
+
+    result = probe_source(source, transport)
+    transient = result.classification == "unreachable" or (
+        result.classification == "unexpected_status" and (result.status_code or 0) >= 500
+    )
+    if not transient:
+        return result
+    sleep(pause_seconds)
+    return probe_source(source, transport)
+
+
 def select_sources(sources: list[dict], requested: list[str]) -> list[dict]:
     """Select all harvestable sources, or an exact explicit smoke-test subset."""
 
@@ -238,7 +253,11 @@ def main(argv: list[str] | None = None) -> int:
         selected = selected[: args.limit]
     session = requests.Session()
     session.max_redirects = ProbePolicy().max_redirects
-    results = [asdict(probe_source(source, session)) for source in selected]
+    results = [asdict(probe_with_retry(source, session)) for source in selected]
+    for item in results:
+        if item["classification"] != "healthy_transport":
+            detail = " ".join(str(part) for part in (item["status_code"], item["detail"], item["final_url"]) if part)
+            print(f"{item['source_id']}: {item['classification']} {detail}".rstrip(), file=sys.stderr)
     payload = json.dumps(results, ensure_ascii=False, indent=2, sort_keys=True) + "\n"
     if args.output:
         args.output.write_text(payload, encoding="utf-8")

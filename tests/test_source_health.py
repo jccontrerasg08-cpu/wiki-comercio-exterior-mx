@@ -5,6 +5,7 @@ from scripts.source_health import (
     ProbePolicy,
     classify_response,
     probe_source,
+    probe_with_retry,
     select_due_sources,
     select_sources,
 )
@@ -130,6 +131,35 @@ class SourceHealthTests(unittest.TestCase):
             observations[item["id"]]["observed_at"] = "2026-08-15"
         second = select_due_sources(sources, observations, date(2026, 8, 16))[:20]
         self.assertIn("source_20", [item["id"] for item in second])
+
+
+class FlakyTransport:
+    """Fails the first request, then answers like the registered page."""
+
+    def __init__(self):
+        self.calls = 0
+
+    def get(self, url, **kwargs):
+        self.calls += 1
+        if self.calls == 1:
+            raise OSError("read timed out")
+        return Response()
+
+
+class RetryTests(unittest.TestCase):
+    def test_a_transient_failure_is_probed_once_more(self):
+        transport = FlakyTransport()
+        pauses = []
+        result = probe_with_retry(SOURCE, transport, sleep=pauses.append)
+        self.assertEqual(result.classification, "healthy_transport")
+        self.assertEqual((transport.calls, len(pauses)), (2, 1))
+
+    def test_a_definite_answer_is_not_retried(self):
+        transport = RecordingRedirectTransport()
+        pauses = []
+        result = probe_with_retry(SOURCE, transport, sleep=pauses.append)
+        self.assertEqual(result.classification, "redirect_host_rejected")
+        self.assertEqual((len(transport.urls), pauses), (1, []))
 
 
 if __name__ == "__main__":
