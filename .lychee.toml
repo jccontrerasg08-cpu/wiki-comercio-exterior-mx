@@ -16,6 +16,9 @@ exclude = [
   "^https://www\\.snice\\.gob\\.mx/cs/avi/snice/drawback\\.html$",
   "^https://www\\.wcoomd\\.org/en/topics/nomenclature\\.aspx$",
   "^https://ec\\.europa\\.eu/eurostat/web/sdmx-infospace/",
+  # El servidor de ICC México no entrega la cadena completa de certificados: lychee lo rechaza con
+  # "SSL certificate not trusted" tanto en iccmex.mx como en www.iccmex.mx (run external-links 2026-12-29).
+  "^https://(www\\.)?iccmex\\.mx/",
   # Repositorio privado: da 404 sin sesión.
   "^https://github\\.com/jccontrerasg08-cpu/aduanamap-mx$"
 ]
